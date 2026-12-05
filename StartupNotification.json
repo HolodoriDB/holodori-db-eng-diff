@@ -511,5 +511,17 @@
             "assetId": "img_banner_full_gacha-pickup-261126-free",
             "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
         }
+    },
+    {
+        "id": "startup_notification-gacha-pickup-261206",
+        "data": {
+            "id": "startup_notification-gacha-pickup-261206",
+            "type": "StartupNotificationType_STARTUP_NOTIFICATION_TYPE_CONTENT",
+            "priority": 261206010,
+            "startTime": "1796522400000",
+            "endTime": "1797386399000",
+            "assetId": "img_banner_full_gacha-pickup-261206",
+            "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
+        }
     }
 ]

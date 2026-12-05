@@ -1214,6 +1214,52 @@
         }
     },
     {
+        "live_special_skill_id": "live_special_skill-card-00030-5-uniq-0125-00",
+        "level": 1,
+        "data": {
+            "liveSpecialSkillId": "live_special_skill-card-00030-5-uniq-0125-00",
+            "level": 1,
+            "liveActiveSkillEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1100",
+            "additionalLiveActiveSkillEffectGroupId": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-350",
+            "effectDurationMillisecond": 11000,
+            "descriptionLangId": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.1-description"
+        }
+    },
+    {
+        "live_special_skill_id": "live_special_skill-card-00030-5-uniq-0125-00",
+        "level": 2,
+        "data": {
+            "liveSpecialSkillId": "live_special_skill-card-00030-5-uniq-0125-00",
+            "level": 2,
+            "liveActiveSkillEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1300",
+            "additionalLiveActiveSkillEffectGroupId": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-450",
+            "effectDurationMillisecond": 11000,
+            "descriptionLangId": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.2-description"
+        }
+    },
+    {
+        "live_special_skill_id": "live_special_skill-card-00037-5-uniq-0124-00",
+        "level": 1,
+        "data": {
+            "liveSpecialSkillId": "live_special_skill-card-00037-5-uniq-0124-00",
+            "level": 1,
+            "liveActiveSkillEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-950",
+            "effectDurationMillisecond": 14000,
+            "descriptionLangId": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.1-description"
+        }
+    },
+    {
+        "live_special_skill_id": "live_special_skill-card-00037-5-uniq-0124-00",
+        "level": 2,
+        "data": {
+            "liveSpecialSkillId": "live_special_skill-card-00037-5-uniq-0124-00",
+            "level": 2,
+            "liveActiveSkillEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1150",
+            "effectDurationMillisecond": 14000,
+            "descriptionLangId": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.2-description"
+        }
+    },
+    {
         "live_special_skill_id": "live_special_skill-card-00036-5-uniq-0029-00",
         "level": 2,
         "data": {

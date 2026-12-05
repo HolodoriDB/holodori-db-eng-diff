@@ -1458,6 +1458,66 @@
         }
     },
     {
+        "live_active_skill_id": "live_active_skill-card-00030-5-uniq-0125-00",
+        "level": 1,
+        "data": {
+            "liveActiveSkillId": "live_active_skill-card-00030-5-uniq-0125-00",
+            "level": 1,
+            "liveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_permil_up-500",
+            "additionalLiveSkillTriggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-gen_5-2",
+            "additionalLiveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_permil_up-1050",
+            "coolTimeMillisecond": 32000,
+            "activationProbabilityPermilMultiply": 550,
+            "effectDurationMillisecond": 11000,
+            "descriptionLangId": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.1-description"
+        }
+    },
+    {
+        "live_active_skill_id": "live_active_skill-card-00030-5-uniq-0125-00",
+        "level": 2,
+        "data": {
+            "liveActiveSkillId": "live_active_skill-card-00030-5-uniq-0125-00",
+            "level": 2,
+            "liveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_permil_up-650",
+            "additionalLiveSkillTriggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-gen_5-2",
+            "additionalLiveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_permil_up-1250",
+            "coolTimeMillisecond": 32000,
+            "activationProbabilityPermilMultiply": 550,
+            "effectDurationMillisecond": 11000,
+            "descriptionLangId": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.2-description"
+        }
+    },
+    {
+        "live_active_skill_id": "live_active_skill-card-00037-5-uniq-0124-00",
+        "level": 1,
+        "data": {
+            "liveActiveSkillId": "live_active_skill-card-00037-5-uniq-0124-00",
+            "level": 1,
+            "liveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_permil_up-950",
+            "additionalLiveSkillTriggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+            "additionalLiveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_effect_up_permil_up-100",
+            "coolTimeMillisecond": 28000,
+            "activationProbabilityPermilMultiply": 550,
+            "effectDurationMillisecond": 9000,
+            "descriptionLangId": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.1-description"
+        }
+    },
+    {
+        "live_active_skill_id": "live_active_skill-card-00037-5-uniq-0124-00",
+        "level": 2,
+        "data": {
+            "liveActiveSkillId": "live_active_skill-card-00037-5-uniq-0124-00",
+            "level": 2,
+            "liveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_permil_up-1100",
+            "additionalLiveSkillTriggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+            "additionalLiveActiveSkillEffectGroupId": "live_active_skill_effect-score_up_effect_up_permil_up-150",
+            "coolTimeMillisecond": 28000,
+            "activationProbabilityPermilMultiply": 550,
+            "effectDurationMillisecond": 9000,
+            "descriptionLangId": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.2-description"
+        }
+    },
+    {
         "live_active_skill_id": "live_active_skill-card-04003-5-uniq-0044-00",
         "level": 1,
         "data": {
