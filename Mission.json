@@ -6159,6 +6159,184 @@
         }
     },
     {
+        "id": "mission-marathon_event-relay-005-chapter-01-marathon_live_play_count",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-01",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-01-marathon_live_play_count",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-01",
+            "nameLangId": "la-mission-marathon_event-marathon_live_play_count",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+            "targetIds1": [
+                "m0415"
+            ],
+            "order": 2
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-chapter-01-marathon_score_quantity",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-01",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-01-marathon_score_quantity",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-01",
+            "nameLangId": "la-mission-marathon_event-marathon_score_quantity_chapter",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_ABSOLUTE_MARATHON_SCORE",
+            "targetIds1": [
+                "marathon_event-relay-005-chapter-01"
+            ],
+            "order": 1
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-chapter-02-marathon_live_play_count",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-02",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-02-marathon_live_play_count",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-02",
+            "nameLangId": "la-mission-marathon_event-marathon_live_play_count",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+            "targetIds1": [
+                "m0418"
+            ],
+            "order": 2
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-chapter-02-marathon_score_quantity",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-02",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-02-marathon_score_quantity",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-02",
+            "nameLangId": "la-mission-marathon_event-marathon_score_quantity_chapter",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_ABSOLUTE_MARATHON_SCORE",
+            "targetIds1": [
+                "marathon_event-relay-005-chapter-02"
+            ],
+            "order": 1
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-chapter-03-marathon_live_play_count",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-03",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-03-marathon_live_play_count",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-03",
+            "nameLangId": "la-mission-marathon_event-marathon_live_play_count",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+            "targetIds1": [
+                "m0416"
+            ],
+            "order": 2
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-chapter-03-marathon_score_quantity",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-03",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-03-marathon_score_quantity",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-03",
+            "nameLangId": "la-mission-marathon_event-marathon_score_quantity_chapter",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_ABSOLUTE_MARATHON_SCORE",
+            "targetIds1": [
+                "marathon_event-relay-005-chapter-03"
+            ],
+            "order": 1
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-chapter-04-marathon_live_play_count",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-04",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-04-marathon_live_play_count",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-04",
+            "nameLangId": "la-mission-marathon_event-marathon_live_play_count",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+            "targetIds1": [
+                "m0417"
+            ],
+            "order": 2
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-chapter-04-marathon_score_quantity",
+        "mission_group_id": "mission_grp-marathon_event-relay-005-chapter-04",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-chapter-04-marathon_score_quantity",
+            "missionGroupId": "mission_grp-marathon_event-relay-005-chapter-04",
+            "nameLangId": "la-mission-marathon_event-marathon_score_quantity_chapter",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_ABSOLUTE_MARATHON_SCORE",
+            "targetIds1": [
+                "marathon_event-relay-005-chapter-04"
+            ],
+            "order": 1
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-daily-live_play_count",
+        "mission_group_id": "mission_grp-marathon_event-relay-005",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-daily-live_play_count",
+            "missionGroupId": "mission_grp-marathon_event-relay-005",
+            "nameLangId": "la-mission-marathon_event-live_play_count",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_DAILY",
+            "type": "MissionType_MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+            "order": 2
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-daily-live_stamina_consumption",
+        "mission_group_id": "mission_grp-marathon_event-relay-005",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-daily-live_stamina_consumption",
+            "missionGroupId": "mission_grp-marathon_event-relay-005",
+            "nameLangId": "la-mission-marathon_event-live_stamina_consumption",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_DAILY",
+            "type": "MissionType_MISSION_TYPE_INCREMENT_LIVE_STAMINA_CONSUMPTION",
+            "order": 3
+        }
+    },
+    {
+        "id": "mission-marathon_event-relay-005-live_play_count",
+        "mission_group_id": "mission_grp-marathon_event-relay-005",
+        "achievement_group_id": "",
+        "character_id": "",
+        "data": {
+            "id": "mission-marathon_event-relay-005-live_play_count",
+            "missionGroupId": "mission_grp-marathon_event-relay-005",
+            "nameLangId": "la-mission-marathon_event-live_play_count",
+            "categoryType": "MissionCategoryType_MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+            "type": "MissionType_MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+            "order": 1
+        }
+    },
+    {
         "id": "mission-event-beginner_mission-increment_multi_live_play_count",
         "mission_group_id": "mission_grp-beginner_mission",
         "achievement_group_id": "",

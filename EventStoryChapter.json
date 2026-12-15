@@ -218,5 +218,45 @@
             "assetId": "event-010",
             "priority": 26112601
         }
+    },
+    {
+        "id": "event_story_chapter-marathon_event-relay-005-chapter-01",
+        "data": {
+            "id": "event_story_chapter-marathon_event-relay-005-chapter-01",
+            "titleLangId": "la-event_story_chapter-marathon_event-relay-005-chapter-01",
+            "unlockConditionGroupId": "cd-event_end-marathon_event-relay-005",
+            "assetId": "marathon_event-relay-005-chapter-01",
+            "priority": 26121601
+        }
+    },
+    {
+        "id": "event_story_chapter-marathon_event-relay-005-chapter-02",
+        "data": {
+            "id": "event_story_chapter-marathon_event-relay-005-chapter-02",
+            "titleLangId": "la-event_story_chapter-marathon_event-relay-005-chapter-02",
+            "unlockConditionGroupId": "cd-event_end-marathon_event-relay-005",
+            "assetId": "marathon_event-relay-005-chapter-02",
+            "priority": 26121602
+        }
+    },
+    {
+        "id": "event_story_chapter-marathon_event-relay-005-chapter-03",
+        "data": {
+            "id": "event_story_chapter-marathon_event-relay-005-chapter-03",
+            "titleLangId": "la-event_story_chapter-marathon_event-relay-005-chapter-03",
+            "unlockConditionGroupId": "cd-event_end-marathon_event-relay-005",
+            "assetId": "marathon_event-relay-005-chapter-03",
+            "priority": 26121603
+        }
+    },
+    {
+        "id": "event_story_chapter-marathon_event-relay-005-chapter-04",
+        "data": {
+            "id": "event_story_chapter-marathon_event-relay-005-chapter-04",
+            "titleLangId": "la-event_story_chapter-marathon_event-relay-005-chapter-04",
+            "unlockConditionGroupId": "cd-event_end-marathon_event-relay-005",
+            "assetId": "marathon_event-relay-005-chapter-04",
+            "priority": 26121604
+        }
     }
 ]

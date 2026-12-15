@@ -41359,6 +41359,434 @@
         }
     },
     {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00004-to-00012",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00004-to-00012",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00004-to-00012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012"
+            ],
+            "order": 6021601
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00004",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00004",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00004",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+                "cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004"
+            ],
+            "order": 6021601
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00016",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00016",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00016",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+                "cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016"
+            ],
+            "order": 6021602
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00031",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00031",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00031",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+                "cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031"
+            ],
+            "order": 6021603
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00035",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00035",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00035",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+                "cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035"
+            ],
+            "order": 6021604
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00016-to-00012",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00016-to-00012",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00016-to-00012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012"
+            ],
+            "order": 6021602
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00031-to-00012",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00031-to-00012",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00031-to-00012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012"
+            ],
+            "order": 6021603
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_00035-to-00012",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_00035-to-00012",
+            "nameLangId": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00035-to-00012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012"
+            ],
+            "order": 6021604
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00012-5-uniq-0126-00_myself",
+        "data": {
+            "id": "live_dial_voice_card_00012-5-uniq-0126-00_myself",
+            "nameLangId": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself"
+            ],
+            "order": 6021603
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00001-to-00034",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00001-to-00034",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00001-to-00034",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034"
+            ],
+            "order": 6021701
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00006-to-00034",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00006-to-00034",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00006-to-00034",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034"
+            ],
+            "order": 6021703
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00018-to-00034",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00018-to-00034",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00018-to-00034",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034"
+            ],
+            "order": 6021702
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00032-to-00034",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00032-to-00034",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00032-to-00034",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034"
+            ],
+            "order": 6021704
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00001",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00001",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00001",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+                "cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001"
+            ],
+            "order": 6021701
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00006",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00006",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00006",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+                "cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006"
+            ],
+            "order": 6021703
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00018",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00018",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00018",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+                "cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018"
+            ],
+            "order": 6021702
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00032",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00032",
+            "nameLangId": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00032",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+                "cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032"
+            ],
+            "order": 6021704
+        }
+    },
+    {
+        "id": "live_dial_voice_card_00034-5-uniq-0127-00_myself",
+        "data": {
+            "id": "live_dial_voice_card_00034-5-uniq-0127-00_myself",
+            "nameLangId": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself"
+            ],
+            "order": 6021703
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_00027-to-04012",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_00027-to-04012",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_00027-to-04012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012"
+            ],
+            "order": 6021801
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_03004-to-04012",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_03004-to-04012",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_03004-to-04012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012"
+            ],
+            "order": 6021802
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_04007-to-04012",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_04007-to-04012",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04007-to-04012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012"
+            ],
+            "order": 6021803
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_04010-to-04012",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_04010-to-04012",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04010-to-04012",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012"
+            ],
+            "order": 6021804
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-00027",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-00027",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-00027",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+                "cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027"
+            ],
+            "order": 6021801
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-03004",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-03004",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-03004",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+                "cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004"
+            ],
+            "order": 6021802
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04007",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04007",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04007",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+                "cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007"
+            ],
+            "order": 6021803
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04010",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04010",
+            "nameLangId": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04010",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+                "cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010"
+            ],
+            "order": 6021804
+        }
+    },
+    {
+        "id": "live_dial_voice_card_04012-5-uniq-0129-00_myself",
+        "data": {
+            "id": "live_dial_voice_card_04012-5-uniq-0129-00_myself",
+            "nameLangId": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself"
+            ],
+            "order": 6021803
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_00005-to-06003",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_00005-to-06003",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00005-to-06003",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003"
+            ],
+            "order": 6021901
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_00037-to-06003",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_00037-to-06003",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00037-to-06003",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003"
+            ],
+            "order": 6021902
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_03007-to-06003",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_03007-to-06003",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_03007-to-06003",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003"
+            ],
+            "order": 6021903
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00005",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00005",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00005",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+                "cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005"
+            ],
+            "order": 6021901
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00037",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00037",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00037",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+                "cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037"
+            ],
+            "order": 6021902
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-03007",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-03007",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-03007",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+                "cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007"
+            ],
+            "order": 6021903
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-06004",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_06003-to-06004",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-06004",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+                "cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004"
+            ],
+            "order": 6021904
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_06004-to-06003",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_06004-to-06003",
+            "nameLangId": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06004-to-06003",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003"
+            ],
+            "order": 6021904
+        }
+    },
+    {
+        "id": "live_dial_voice_card_06003-5-uniq-0128-00_myself",
+        "data": {
+            "id": "live_dial_voice_card_06003-5-uniq-0128-00_myself",
+            "nameLangId": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+            "characterVoiceIds": [
+                "cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself"
+            ],
+            "order": 6021903
+        }
+    },
+    {
         "id": "live_dial_voice_card_00001-5-uniq-0000-00_00001-to-00002",
         "data": {
             "id": "live_dial_voice_card_00001-5-uniq-0000-00_00001-to-00002",
