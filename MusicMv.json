@@ -3055,6 +3055,35 @@
         }
     },
     {
+        "music_id": "m0553",
+        "number": 1,
+        "data": {
+            "musicId": "m0553",
+            "number": 1,
+            "musicMvCategoryId": "music_mv_category-mv",
+            "mvAssetId": "m0553-mv-01",
+            "nameLangId": "la-music_mv_category-mv",
+            "thumbnailAssetId": "m0553-mv-01",
+            "descriptionLangId": "la-music_mv-m0553-mv-01-description",
+            "order": 1
+        }
+    },
+    {
+        "music_id": "m0553",
+        "number": 2,
+        "data": {
+            "musicId": "m0553",
+            "number": 2,
+            "musicMvCategoryId": "music_mv_category-mv_light",
+            "slideMvAssetId": "m0553-mv-01",
+            "slideMvAssetCount": 20,
+            "nameLangId": "la-music_mv_category-mv_light",
+            "thumbnailAssetId": "m0553-mv-01",
+            "descriptionLangId": "la-music_mv-m0553-mv-01-description",
+            "order": 2
+        }
+    },
+    {
         "music_id": "m0365",
         "number": 1,
         "data": {

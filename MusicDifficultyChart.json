@@ -495,6 +495,50 @@
         }
     },
     {
+        "music_id": "m0553",
+        "difficulty_type": 1,
+        "data": {
+            "musicId": "m0553",
+            "difficultyType": "MusicDifficultyType_MUSIC_DIFFICULTY_TYPE_EASY",
+            "fullComboNoteCount": 403,
+            "maxComboCountRewardThreshold": 300,
+            "scoreCoefficientPermyriadMultiply": 10601
+        }
+    },
+    {
+        "music_id": "m0553",
+        "difficulty_type": 4,
+        "data": {
+            "musicId": "m0553",
+            "difficultyType": "MusicDifficultyType_MUSIC_DIFFICULTY_TYPE_EXPERT",
+            "fullComboNoteCount": 1216,
+            "maxComboCountRewardThreshold": 950,
+            "scoreCoefficientPermyriadMultiply": 10601
+        }
+    },
+    {
+        "music_id": "m0553",
+        "difficulty_type": 3,
+        "data": {
+            "musicId": "m0553",
+            "difficultyType": "MusicDifficultyType_MUSIC_DIFFICULTY_TYPE_HARD",
+            "fullComboNoteCount": 806,
+            "maxComboCountRewardThreshold": 650,
+            "scoreCoefficientPermyriadMultiply": 10601
+        }
+    },
+    {
+        "music_id": "m0553",
+        "difficulty_type": 2,
+        "data": {
+            "musicId": "m0553",
+            "difficultyType": "MusicDifficultyType_MUSIC_DIFFICULTY_TYPE_NORMAL",
+            "fullComboNoteCount": 560,
+            "maxComboCountRewardThreshold": 450,
+            "scoreCoefficientPermyriadMultiply": 10601
+        }
+    },
+    {
         "music_id": "m0034",
         "difficulty_type": 1,
         "data": {
