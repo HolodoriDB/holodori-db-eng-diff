@@ -851,6 +851,12 @@
         }
     },
     {
+        "mission_type": 1056,
+        "data": {
+            "missionType": "MissionType_MISSION_TYPE_ABSOLUTE_LIVE_TOWER_EXTRA_STAGE_CLEAR_LEVEL"
+        }
+    },
+    {
         "mission_type": 2000,
         "data": {
             "missionType": "MissionType_MISSION_TYPE_CONDITION_SATISFY"

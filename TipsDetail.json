@@ -188,28 +188,6 @@
         }
     },
     {
-        "tips_id": "tips-game_screen-creative-chart",
-        "number": 7,
-        "data": {
-            "tipsId": "tips-game_screen-creative-chart",
-            "number": 7,
-            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
-            "assetId": "img_ui_tips_creative-chart-007",
-            "descriptionLangId": "la-tips-game_screen-creative-chart-7"
-        }
-    },
-    {
-        "tips_id": "tips-game_screen-creative-chart",
-        "number": 8,
-        "data": {
-            "tipsId": "tips-game_screen-creative-chart",
-            "number": 8,
-            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
-            "assetId": "img_ui_tips_creative-chart-008",
-            "descriptionLangId": "la-tips-game_screen-creative-chart-8"
-        }
-    },
-    {
         "tips_id": "tips-game_screen-jump-rope-multi",
         "number": 2,
         "data": {
@@ -460,6 +438,28 @@
             "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
             "assetId": "img_ui_tips-game-event_mission-004-02",
             "descriptionLangId": "la-tips-hint-marathon_mission-description-4"
+        }
+    },
+    {
+        "tips_id": "tips-game_screen-creative-chart",
+        "number": 7,
+        "data": {
+            "tipsId": "tips-game_screen-creative-chart",
+            "number": 7,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
+            "assetId": "img_ui_tips_creative-chart-009",
+            "descriptionLangId": "la-tips-game_screen-creative-chart-7"
+        }
+    },
+    {
+        "tips_id": "tips-game_screen-creative-chart",
+        "number": 8,
+        "data": {
+            "tipsId": "tips-game_screen-creative-chart",
+            "number": 8,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
+            "assetId": "img_ui_tips_creative-chart-007",
+            "descriptionLangId": "la-tips-game_screen-creative-chart-8"
         }
     },
     {
@@ -1626,6 +1626,220 @@
             "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
             "assetId": "img_ui_tips_mg-shogi-003",
             "descriptionLangId": "la-tips-shogi-description-3"
+        }
+    },
+    {
+        "tips_id": "tips-game_screen-creative-chart",
+        "number": 9,
+        "data": {
+            "tipsId": "tips-game_screen-creative-chart",
+            "number": 9,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
+            "assetId": "img_ui_tips_creative-chart-008",
+            "descriptionLangId": "la-tips-game_screen-creative-chart-9"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live-option-detail-connection-status-color",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live-option-detail-connection-status-color",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live-option-detail-connection-status-color-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live-option-detail-connection-status-display",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live-option-detail-connection-status-display",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live-option-detail-connection-status-display-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live-option-detail-connection-status-position",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live-option-detail-connection-status-position",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live-option-detail-connection-status-position-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_option_auto_retry",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_option_auto_retry",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_option_auto_retry-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_option_detail_pause_button",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_option_detail_pause_button",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_option_detail_pause_button-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_option_detail_perfect_plus_display",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_option_detail_perfect_plus_display",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_option_detail_perfect_plus_display-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_option_detail_skip_retry_performance",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_option_detail_skip_retry_performance",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_option_detail_skip_retry_performance-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_option_detail_technical_achievement_rate_display",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_option_detail_technical_achievement_rate_display",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_option_detail_timing_judgement_live_option_auto_retry",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_option_detail_timing_judgement_live_option_auto_retry",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_mode_select",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_mode_select",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_mode_select-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_option_player_list",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_option_player_list",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_option_player_list-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_option_ranking_header",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_option_ranking_header",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_option_ranking_header-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_option_ranking_lane",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_option_ranking_lane",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_option_ranking_lane-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_option_score_difference",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_option_score_difference",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_option_score_difference-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_option_score_lane",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_option_score_lane",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_option_score_lane-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_room_setting",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_room_setting",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_room_setting-description"
+        }
+    },
+    {
+        "tips_id": "tips-hint-live_versus_user_setting",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-hint-live_versus_user_setting",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_NONE",
+            "descriptionLangId": "la-tips-hint-live_versus_user_setting-description"
+        }
+    },
+    {
+        "tips_id": "tips-live_practice",
+        "number": 1,
+        "data": {
+            "tipsId": "tips-live_practice",
+            "number": 1,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
+            "assetId": "img_ui_tips-live_practice-001",
+            "descriptionLangId": "la-tips-live_practice--description-1"
+        }
+    },
+    {
+        "tips_id": "tips-live_practice",
+        "number": 2,
+        "data": {
+            "tipsId": "tips-live_practice",
+            "number": 2,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
+            "assetId": "img_ui_tips-live_practice-002",
+            "descriptionLangId": "la-tips-live_practice--description-2"
+        }
+    },
+    {
+        "tips_id": "tips-live_practice",
+        "number": 3,
+        "data": {
+            "tipsId": "tips-live_practice",
+            "number": 3,
+            "assetType": "TipsAssetType_TIPS_ASSET_TYPE_IMAGE",
+            "assetId": "img_ui_tips-live_practice-003",
+            "descriptionLangId": "la-tips-live_practice--description-3"
         }
     },
     {

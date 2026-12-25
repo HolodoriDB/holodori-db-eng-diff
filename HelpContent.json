@@ -1,26 +1,5 @@
 [
     {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 15,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 15,
-            "titleLangId": "la-help_category-help-creative-chart-15-title",
-            "textLangId": "la-help_category-help-creative-chart-15-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-game",
-        "number": 4,
-        "data": {
-            "helpCategoryId": "help_category-help-game",
-            "number": 4,
-            "titleLangId": "la-help_category-help-game-4-title",
-            "textLangId": "la-help_category-help-game-4-text",
-            "viewConditionGroupId": "cd-quest_clear-quest-main-w1-01-11"
-        }
-    },
-    {
         "help_category_id": "help_category-faq-live",
         "number": 6,
         "data": {
@@ -28,28 +7,6 @@
             "number": 6,
             "titleLangId": "la-help_category-faq-live-6-title",
             "textLangId": "la-help_category-faq-live-6-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-game",
-        "number": 7,
-        "data": {
-            "helpCategoryId": "help_category-help-game",
-            "number": 7,
-            "titleLangId": "la-help_category-help-game-7-title",
-            "textLangId": "la-help_category-help-game-7-text",
-            "viewConditionGroupId": "cd-perm-a01-chase"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-game",
-        "number": 8,
-        "data": {
-            "helpCategoryId": "help_category-help-game",
-            "number": 8,
-            "titleLangId": "la-help_category-help-game-8-title",
-            "textLangId": "la-help_category-help-game-8-text",
-            "viewConditionGroupId": "cd-quest_clear-quest-main-w1-03-08"
         }
     },
     {
@@ -85,14 +42,194 @@
         }
     },
     {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 11,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 11,
+            "titleLangId": "la-help_category-help-creative-chart-11-title",
+            "textLangId": "la-help_category-help-creative-chart-11-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 12,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 12,
+            "titleLangId": "la-help_category-help-creative-chart-12-title",
+            "textLangId": "la-help_category-help-creative-chart-12-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 13,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 13,
+            "titleLangId": "la-help_category-help-creative-chart-13-title",
+            "textLangId": "la-help_category-help-creative-chart-13-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 14,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 14,
+            "titleLangId": "la-help_category-help-creative-chart-14-title",
+            "textLangId": "la-help_category-help-creative-chart-14-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 15,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 15,
+            "titleLangId": "la-help_category-help-creative-chart-15-title",
+            "textLangId": "la-help_category-help-creative-chart-15-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 16,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 16,
+            "titleLangId": "la-help_category-help-creative-chart-16-title",
+            "textLangId": "la-help_category-help-creative-chart-16-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 7,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 7,
+            "titleLangId": "la-help_category-help-creative-chart-7-title",
+            "textLangId": "la-help_category-help-creative-chart-7-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 8,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 8,
+            "titleLangId": "la-help_category-help-creative-chart-8-title",
+            "textLangId": "la-help_category-help-creative-chart-8-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 9,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 9,
+            "titleLangId": "la-help_category-help-creative-chart-9-title",
+            "textLangId": "la-help_category-help-creative-chart-9-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-exchange",
+        "number": 3,
+        "data": {
+            "helpCategoryId": "help_category-help-exchange",
+            "number": 3,
+            "titleLangId": "la-help_category-help-exchange-3-title",
+            "textLangId": "la-help_category-help-exchange-3-text",
+            "viewConditionGroupId": "cd-quest_clear-quest-main-w1-03-04-2"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-game",
+        "number": 10,
+        "data": {
+            "helpCategoryId": "help_category-help-game",
+            "number": 10,
+            "titleLangId": "la-help_category-help-game-10-title",
+            "textLangId": "la-help_category-help-game-10-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-game",
+        "number": 3,
+        "data": {
+            "helpCategoryId": "help_category-help-game",
+            "number": 3,
+            "titleLangId": "la-help_category-help-game-3-title",
+            "textLangId": "la-help_category-help-game-3-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-game",
+        "number": 4,
+        "data": {
+            "helpCategoryId": "help_category-help-game",
+            "number": 4,
+            "titleLangId": "la-help_category-help-game-4-title",
+            "textLangId": "la-help_category-help-game-4-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-game",
+        "number": 5,
+        "data": {
+            "helpCategoryId": "help_category-help-game",
+            "number": 5,
+            "titleLangId": "la-help_category-help-game-5-title",
+            "textLangId": "la-help_category-help-game-5-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-game",
+        "number": 7,
+        "data": {
+            "helpCategoryId": "help_category-help-game",
+            "number": 7,
+            "titleLangId": "la-help_category-help-game-7-title",
+            "textLangId": "la-help_category-help-game-7-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-game",
+        "number": 8,
+        "data": {
+            "helpCategoryId": "help_category-help-game",
+            "number": 8,
+            "titleLangId": "la-help_category-help-game-8-title",
+            "textLangId": "la-help_category-help-game-8-text"
+        }
+    },
+    {
         "help_category_id": "help_category-help-game",
         "number": 9,
         "data": {
             "helpCategoryId": "help_category-help-game",
             "number": 9,
             "titleLangId": "la-help_category-help-game-9-title",
-            "textLangId": "la-help_category-help-game-9-text",
-            "viewConditionGroupId": "cd-perm-a03-shogi"
+            "textLangId": "la-help_category-help-game-9-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 10,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 10,
+            "titleLangId": "la-help_category-help-rhythm-10-title",
+            "textLangId": "la-help_category-help-rhythm-10-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 11,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 11,
+            "titleLangId": "la-help_category-help-rhythm-11-title",
+            "textLangId": "la-help_category-help-rhythm-11-text"
         }
     },
     {
@@ -102,8 +239,78 @@
             "helpCategoryId": "help_category-help-rhythm",
             "number": 13,
             "titleLangId": "la-help_category-help-rhythm-13-title",
-            "textLangId": "la-help_category-help-rhythm-13-text",
+            "textLangId": "la-help_category-help-rhythm-13-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 14,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 14,
+            "titleLangId": "la-help_category-help-rhythm-14-title",
+            "textLangId": "la-help_category-help-rhythm-14-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 15,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 15,
+            "titleLangId": "la-help_category-help-rhythm-15-title",
+            "textLangId": "la-help_category-help-rhythm-15-text",
             "viewConditionGroupId": "cd-live_tower-default-unlock"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 16,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 16,
+            "titleLangId": "la-help_category-help-rhythm-16-title",
+            "textLangId": "la-help_category-help-rhythm-16-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 8,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 8,
+            "titleLangId": "la-help_category-help-rhythm-8-title",
+            "textLangId": "la-help_category-help-rhythm-8-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 9,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 9,
+            "titleLangId": "la-help_category-help-rhythm-9-title",
+            "textLangId": "la-help_category-help-rhythm-9-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-game",
+        "number": 6,
+        "data": {
+            "helpCategoryId": "help_category-help-game",
+            "number": 6,
+            "titleLangId": "la-help_category-help-game-6-title",
+            "textLangId": "la-help_category-help-game-6-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-rhythm",
+        "number": 12,
+        "data": {
+            "helpCategoryId": "help_category-help-rhythm",
+            "number": 12,
+            "titleLangId": "la-help_category-help-rhythm-12-title",
+            "textLangId": "la-help_category-help-rhythm-12-text"
         }
     },
     {
@@ -136,17 +343,6 @@
             "titleLangId": "la-help_category-help-exchange-2-title",
             "textLangId": "la-help_category-help-exchange-2-text",
             "viewConditionGroupId": "cd-quest_clear-quest-main-w1-02-02"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-game",
-        "number": 6,
-        "data": {
-            "helpCategoryId": "help_category-help-game",
-            "number": 6,
-            "titleLangId": "la-help_category-help-game-6-title",
-            "textLangId": "la-help_category-help-game-6-text",
-            "viewConditionGroupId": "cd-quest_clear-quest-main-w1-02-08-1-5"
         }
     },
     {
@@ -276,16 +472,6 @@
         }
     },
     {
-        "help_category_id": "help_category-help-rhythm",
-        "number": 12,
-        "data": {
-            "helpCategoryId": "help_category-help-rhythm",
-            "number": 12,
-            "titleLangId": "la-help_category-help-rhythm-12-title",
-            "textLangId": "la-help_category-help-rhythm-12-text"
-        }
-    },
-    {
         "help_category_id": "help_category-help-creative-chart",
         "number": 1,
         "data": {
@@ -293,56 +479,6 @@
             "number": 1,
             "titleLangId": "la-help_category-help-creative-chart-1-title",
             "textLangId": "la-help_category-help-creative-chart-1-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 10,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 10,
-            "titleLangId": "la-help_category-help-creative-chart-10-title",
-            "textLangId": "la-help_category-help-creative-chart-10-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 11,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 11,
-            "titleLangId": "la-help_category-help-creative-chart-11-title",
-            "textLangId": "la-help_category-help-creative-chart-11-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 12,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 12,
-            "titleLangId": "la-help_category-help-creative-chart-12-title",
-            "textLangId": "la-help_category-help-creative-chart-12-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 13,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 13,
-            "titleLangId": "la-help_category-help-creative-chart-13-title",
-            "textLangId": "la-help_category-help-creative-chart-13-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 14,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 14,
-            "titleLangId": "la-help_category-help-creative-chart-14-title",
-            "textLangId": "la-help_category-help-creative-chart-14-text"
         }
     },
     {
@@ -393,36 +529,6 @@
             "number": 6,
             "titleLangId": "la-help_category-help-creative-chart-6-title",
             "textLangId": "la-help_category-help-creative-chart-6-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 7,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 7,
-            "titleLangId": "la-help_category-help-creative-chart-7-title",
-            "textLangId": "la-help_category-help-creative-chart-7-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 8,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 8,
-            "titleLangId": "la-help_category-help-creative-chart-8-title",
-            "textLangId": "la-help_category-help-creative-chart-8-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-creative-chart",
-        "number": 9,
-        "data": {
-            "helpCategoryId": "help_category-help-creative-chart",
-            "number": 9,
-            "titleLangId": "la-help_category-help-creative-chart-9-title",
-            "textLangId": "la-help_category-help-creative-chart-9-text"
         }
     },
     {
@@ -569,28 +675,6 @@
         }
     },
     {
-        "help_category_id": "help_category-help-game",
-        "number": 3,
-        "data": {
-            "helpCategoryId": "help_category-help-game",
-            "number": 3,
-            "titleLangId": "la-help_category-help-game-3-title",
-            "textLangId": "la-help_category-help-game-3-text",
-            "viewConditionGroupId": "cd-quest_clear-quest-main-w1-01-03"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-game",
-        "number": 5,
-        "data": {
-            "helpCategoryId": "help_category-help-game",
-            "number": 5,
-            "titleLangId": "la-help_category-help-game-5-title",
-            "textLangId": "la-help_category-help-game-5-text",
-            "viewConditionGroupId": "cd-quest_clear-quest-main-w1-02-02-1-2"
-        }
-    },
-    {
         "help_category_id": "help_category-help-park",
         "number": 1,
         "data": {
@@ -712,26 +796,6 @@
     },
     {
         "help_category_id": "help_category-help-rhythm",
-        "number": 10,
-        "data": {
-            "helpCategoryId": "help_category-help-rhythm",
-            "number": 10,
-            "titleLangId": "la-help_category-help-rhythm-10-title",
-            "textLangId": "la-help_category-help-rhythm-10-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-rhythm",
-        "number": 11,
-        "data": {
-            "helpCategoryId": "help_category-help-rhythm",
-            "number": 11,
-            "titleLangId": "la-help_category-help-rhythm-11-title",
-            "textLangId": "la-help_category-help-rhythm-11-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-rhythm",
         "number": 2,
         "data": {
             "helpCategoryId": "help_category-help-rhythm",
@@ -791,26 +855,6 @@
         }
     },
     {
-        "help_category_id": "help_category-help-rhythm",
-        "number": 8,
-        "data": {
-            "helpCategoryId": "help_category-help-rhythm",
-            "number": 8,
-            "titleLangId": "la-help_category-help-rhythm-8-title",
-            "textLangId": "la-help_category-help-rhythm-8-text"
-        }
-    },
-    {
-        "help_category_id": "help_category-help-rhythm",
-        "number": 9,
-        "data": {
-            "helpCategoryId": "help_category-help-rhythm",
-            "number": 9,
-            "titleLangId": "la-help_category-help-rhythm-9-title",
-            "textLangId": "la-help_category-help-rhythm-9-text"
-        }
-    },
-    {
         "help_category_id": "help_category-help-shop",
         "number": 1,
         "data": {
@@ -828,6 +872,16 @@
             "number": 1,
             "titleLangId": "la-help_category-help-account-alignment-1-title",
             "textLangId": "la-help_category-help-account-alignment-1-text"
+        }
+    },
+    {
+        "help_category_id": "help_category-help-creative-chart",
+        "number": 10,
+        "data": {
+            "helpCategoryId": "help_category-help-creative-chart",
+            "number": 10,
+            "titleLangId": "la-help_category-help-creative-chart-10-title",
+            "textLangId": "la-help_category-help-creative-chart-10-text"
         }
     },
     {

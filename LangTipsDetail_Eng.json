@@ -528,13 +528,20 @@
         "id": "la-tips-game_screen-creative-chart-7",
         "data": {
             "id": "la-tips-game_screen-creative-chart-7",
-            "text": "You can place Decorative Notes like Long Notes that are purely for visual purposes and don't need to be tapped.\n\nChoose a color before positioning, whichever color you like!"
+            "text": "You can place and configure notes and other elements on three layers!\n\nThe notes will appear in front of or behind one another according to their layer order!"
         }
     },
     {
         "id": "la-tips-game_screen-creative-chart-8",
         "data": {
             "id": "la-tips-game_screen-creative-chart-8",
+            "text": "You can place <color=#ff3bc8>Decorative Notes</color> like Long Notes <color=#ff3bc8>that are purely for visual purposes and don't need to be tapped</color>.\n\nBe sure to select the color you like the most before placing them!\nYou can also use the Gradation Settings to apply a two-color gradient, and adjust their opacity!"
+        }
+    },
+    {
+        "id": "la-tips-game_screen-creative-chart-9",
+        "data": {
+            "id": "la-tips-game_screen-creative-chart-9",
             "text": "<color=#ff3bc8>You can access all the settings for the Editor menu by tapping the gear icon</color>!\n\nFor more details on Editor functions, you can view the How to Play in the upper right corner!"
         }
     },
@@ -1015,6 +1022,27 @@
         }
     },
     {
+        "id": "la-tips-hint-live-option-detail-connection-status-color-description",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-color-description",
+            "text": "You can choose between \"Three Colors\" and \"White\" for the display color.\n\nThree Colors: The color changes according to the connection status.\nWhite: The display remains white regardless of the connection status."
+        }
+    },
+    {
+        "id": "la-tips-hint-live-option-detail-connection-status-display-description",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-display-description",
+            "text": "You can turn the connection status display ON or OFF."
+        }
+    },
+    {
+        "id": "la-tips-hint-live-option-detail-connection-status-position-description",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-position-description",
+            "text": "You can choose between \"Center\" and \"Top Right\" for the connection status display position."
+        }
+    },
+    {
         "id": "la-tips-hint-live_card_leveling-description-1",
         "data": {
             "id": "la-tips-hint-live_card_leveling-description-1",
@@ -1061,6 +1089,13 @@
         "data": {
             "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-description-1",
             "text": "Check this box to allow matching with players who have enabled Auto-Play.\nUncheck this box to only be matched with players who have not enabled Auto-Play.\n\nThis setting applies to all matching, including each mode and Private Rooms."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_auto_retry-description",
+        "data": {
+            "id": "la-tips-hint-live_option_auto_retry-description",
+            "text": "When this setting is turned on, the Live will automatically restart as soon as the specified conditions are met, even in the middle of a Song.\n\nYou can set the conditions under \"Retry Conditions\".\n\nLIFE 0: When your Life reaches 0, the stage will restart.\n\nGOOD & below: If you score a GOOD & below, the stage will restart.\n\nGREAT & below: If you score a GREAT & below, the stage will restart.\n\nTechnical Success Rate below Personal Best: If your Technical Success Rate falls below your Personal Best, the stage will restart.\n\nBelow Specified Technical Success Rate: If the Technical Success Rate falls below the specified threshold, the stage will restart.\n\n* If the \"Auto-Retry\" setting is turned on, the stage will restart when your LIFE reaches 0, even if you have not selected \"LIFE 0\" as your Retry Condition."
         }
     },
     {
@@ -1141,6 +1176,20 @@
         }
     },
     {
+        "id": "la-tips-hint-live_option_detail_pause_button-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_pause_button-description",
+            "text": "You can choose whether to open the Pause Screen by tapping or holding the Pause Button."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_perfect_plus_display-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_perfect_plus_display-description",
+            "text": "* This setting is intended for advanced players.\n\nTurns the PERFECT+ judgment display ON or OFF during the rhythm game and on the regular results screen.\nPERFECT+ requires even more precise timing than PERFECT, but awards the same score."
+        }
+    },
+    {
         "id": "la-tips-hint-live_option_detail_rhythm_support-description-1",
         "data": {
             "id": "la-tips-hint-live_option_detail_rhythm_support-description-1",
@@ -1173,6 +1222,13 @@
         "data": {
             "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-description-1",
             "text": "You can set to display score boosting Skills above Judgement Text, such as “PERFECT.”"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_skip_retry_performance-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_skip_retry_performance-description",
+            "text": "You can enable/disable the Song intro animation that plays when you retry."
         }
     },
     {
@@ -1222,6 +1278,20 @@
         "data": {
             "id": "la-tips-hint-live_option_detail_tap_vibration-description-1",
             "text": "You can adjust the intensity of the device's tap vibration."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description",
+            "text": "* This setting is intended for advanced players.\n\nWhen PERFECT+ is ON, you can turn the Technical Success Rate display ON or OFF during the rhythm game.\nThe Technical Success Rate is calculated as your Technical Score's percentage of the maximum possible Technical Score. Achieving PERFECT+ on every note gives you 100.00%.\nTechnical Score depends solely on rhythm game judgments, regardless of team formation. More accurate judgments award higher scores."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description",
+            "text": "* These settings are intended for experienced players.\n\nYou can enable to display the time difference of the precise timing of a Note(in ms) and when you tapped it."
         }
     },
     {
@@ -1470,6 +1540,62 @@
         }
     },
     {
+        "id": "la-tips-hint-live_versus_mode_select-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_mode_select-description",
+            "text": "You can choose the rules for Variety Battle.\nAfter matchmaking, you can change them again."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_player_list-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_player_list-description",
+            "text": "Choose whether to display all players' names and scores in the top-left corner of the screen."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_ranking_header-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_ranking_header-description",
+            "text": "Choose whether to display your ranking at the top of the screen."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_ranking_lane-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_ranking_lane-description",
+            "text": "Choose how your ranking appears on the lanes: \"Always,\" \"Only when changed,\" or \"OFF.\"\n\nAlways: Your ranking is always displayed.\nOnly when changed: Your ranking is displayed only when it changes.\nOFF: Your ranking is not displayed on the lanes."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_score_difference-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_score_difference-description",
+            "text": "Choose where to display the score difference between you and the players immediately above and below you: \"Above Judgment,\" \"Top Right,\" or \"OFF.\"\n\nAbove Judgment: Displays the difference above the note judgment indicator.\nTop Right: Displays the difference in the top-right corner of the screen.\nOFF: Does not display score differences from other players."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_score_lane-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_score_lane-description",
+            "text": "Choose whether to display your score on the lanes.\nThe value displayed depends on the rules.\n\nScore: Battle Score\nCasual Technical: Casual Technical Success Rate\nTechnical: Technical Success Rate\nMiss Count: Number of Misses\nSurvival: Remaining Life"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_room_setting-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_room_setting-description",
+            "text": "You can change the Variety Room Settings.\nAfter matchmaking, you can change them again.\n\nChart Mode:\nChoose between Official Charts and Created Charts.\n\nSelect Song:\nChoose how songs are selected: \"Everyone,\" \"Host,\" or \"Random.\"\nEveryone: A song is selected randomly from everyone's choices.\nHost: The host selects the song.\nRandom: A song is selected randomly.\n\nSelect Difficulty:\nChoose how difficulty is selected: \"Everyone\" or \"Host.\"\nEveryone: Each player can choose their preferred difficulty.\nHost: The host selects the difficulty."
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_user_setting-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_user_setting-description",
+            "text": "Change your options for playing in Variety Battle rooms.\nAfter matchmaking, you can change them again."
+        }
+    },
+    {
         "id": "la-tips-hint-marathon_area-description-1",
         "data": {
             "id": "la-tips-hint-marathon_area-description-1",
@@ -1712,6 +1838,27 @@
         "data": {
             "id": "la-tips-live-description-1",
             "text": "A Unit is made up of <color=#ff3bc8>a leader and five Members.</color>\n\nThe Unit Score is determined by the leader's outfit skills, and the Members' parameters, skills, and more!"
+        }
+    },
+    {
+        "id": "la-tips-live_practice--description-1",
+        "data": {
+            "id": "la-tips-live_practice--description-1",
+            "text": "In Practice Mode, <color=#ff3bc8>you can play a Live to the end even when your Life reaches 0</color>!\n\n* Live Boosts will not be used, and the results are neither saved nor counted toward your play records."
+        }
+    },
+    {
+        "id": "la-tips-live_practice--description-2",
+        "data": {
+            "id": "la-tips-live_practice--description-2",
+            "text": "Pause the game to access useful features!\n\nYou can <color=#ff3bc8>turn Auto-Play ON/OFF, rewind, and skip</color>, as well as <color=#ff3bc8>set start and end flags</color> to practice specific sections repeatedly!"
+        }
+    },
+    {
+        "id": "la-tips-live_practice--description-3",
+        "data": {
+            "id": "la-tips-live_practice--description-3",
+            "text": "Adjust the <color=#ff3bc8>playback speed</color> to practice at a slower pace!\n\nYou can also turn <color=#ff3bc8>Input Visualization</color> ON to see where you are tapping or pressing on the screen!"
         }
     },
     {

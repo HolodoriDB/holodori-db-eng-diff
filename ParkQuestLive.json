@@ -264,10 +264,10 @@
             "id": "quest_live-main-w1-03-02-1-1",
             "musicId": "m0002",
             "deckType": "ParkQuestLiveDeckType_PARK_QUEST_LIVE_DECK_TYPE_FREE",
-            "clearScore": "720000",
-            "liveDeckEvaluationValueBenchmarkThresholdS": "740000",
-            "liveDeckEvaluationValueBenchmarkThresholdA": "655000",
-            "liveDeckEvaluationValueBenchmarkThresholdB": "500000"
+            "clearScore": "670000",
+            "liveDeckEvaluationValueBenchmarkThresholdS": "690000",
+            "liveDeckEvaluationValueBenchmarkThresholdA": "605000",
+            "liveDeckEvaluationValueBenchmarkThresholdB": "465000"
         }
     },
     {
@@ -276,11 +276,11 @@
             "id": "quest_live-main-w1-03-06-1-4",
             "musicId": "m0121",
             "deckType": "ParkQuestLiveDeckType_PARK_QUEST_LIVE_DECK_TYPE_FREE",
-            "clearScore": "840000",
+            "clearScore": "750000",
             "liveSkinGroupId": "live_skin_group-area-a03",
-            "liveDeckEvaluationValueBenchmarkThresholdS": "865000",
-            "liveDeckEvaluationValueBenchmarkThresholdA": "760000",
-            "liveDeckEvaluationValueBenchmarkThresholdB": "585000"
+            "liveDeckEvaluationValueBenchmarkThresholdS": "770000",
+            "liveDeckEvaluationValueBenchmarkThresholdA": "680000",
+            "liveDeckEvaluationValueBenchmarkThresholdB": "525000"
         }
     },
     {
@@ -289,11 +289,11 @@
             "id": "quest_live-main-w1-03-10-1-7",
             "musicId": "m0137",
             "deckType": "ParkQuestLiveDeckType_PARK_QUEST_LIVE_DECK_TYPE_FREE",
-            "clearScore": "1030000",
+            "clearScore": "830000",
             "liveSkinGroupId": "live_skin_group-area-a03",
-            "liveDeckEvaluationValueBenchmarkThresholdS": "1060000",
-            "liveDeckEvaluationValueBenchmarkThresholdA": "935000",
-            "liveDeckEvaluationValueBenchmarkThresholdB": "720000"
+            "liveDeckEvaluationValueBenchmarkThresholdS": "850000",
+            "liveDeckEvaluationValueBenchmarkThresholdA": "755000",
+            "liveDeckEvaluationValueBenchmarkThresholdB": "580000"
         }
     },
     {
@@ -302,11 +302,11 @@
             "id": "quest_live-main-w1-03-15-1-4",
             "musicId": "m0354",
             "deckType": "ParkQuestLiveDeckType_PARK_QUEST_LIVE_DECK_TYPE_FREE",
-            "clearScore": "1200000",
+            "clearScore": "950000",
             "liveSkinGroupId": "live_skin_group-area-a03",
-            "liveDeckEvaluationValueBenchmarkThresholdS": "1235000",
-            "liveDeckEvaluationValueBenchmarkThresholdA": "1090000",
-            "liveDeckEvaluationValueBenchmarkThresholdB": "840000"
+            "liveDeckEvaluationValueBenchmarkThresholdS": "975000",
+            "liveDeckEvaluationValueBenchmarkThresholdA": "860000",
+            "liveDeckEvaluationValueBenchmarkThresholdB": "665000"
         }
     },
     {
@@ -468,6 +468,19 @@
         }
     },
     {
+        "id": "quest_live-main-w1-02-12-1-5",
+        "data": {
+            "id": "quest_live-main-w1-02-12-1-5",
+            "musicId": "m0301",
+            "deckType": "ParkQuestLiveDeckType_PARK_QUEST_LIVE_DECK_TYPE_FREE",
+            "clearScore": "600000",
+            "liveSkinGroupId": "live_skin_group-area-a02",
+            "liveDeckEvaluationValueBenchmarkThresholdS": "615000",
+            "liveDeckEvaluationValueBenchmarkThresholdA": "545000",
+            "liveDeckEvaluationValueBenchmarkThresholdB": "420000"
+        }
+    },
+    {
         "id": "quest_live-area-a01-01-1-2",
         "data": {
             "id": "quest_live-area-a01-01-1-2",
@@ -620,19 +633,6 @@
             "liveDeckEvaluationValueBenchmarkThresholdS": "335000",
             "liveDeckEvaluationValueBenchmarkThresholdA": "300000",
             "liveDeckEvaluationValueBenchmarkThresholdB": "230000"
-        }
-    },
-    {
-        "id": "quest_live-main-w1-02-12-1-5",
-        "data": {
-            "id": "quest_live-main-w1-02-12-1-5",
-            "musicId": "m0301",
-            "deckType": "ParkQuestLiveDeckType_PARK_QUEST_LIVE_DECK_TYPE_FREE",
-            "clearScore": "700000",
-            "liveSkinGroupId": "live_skin_group-area-a02",
-            "liveDeckEvaluationValueBenchmarkThresholdS": "720000",
-            "liveDeckEvaluationValueBenchmarkThresholdA": "635000",
-            "liveDeckEvaluationValueBenchmarkThresholdB": "490000"
         }
     },
     {

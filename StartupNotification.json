@@ -547,5 +547,66 @@
             "assetId": "img_banner_full_info-stream-152",
             "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
         }
+    },
+    {
+        "id": "startup_noti-exchange-anniv_half_comingup-261225",
+        "data": {
+            "id": "startup_noti-exchange-anniv_half_comingup-261225",
+            "type": "StartupNotificationType_STARTUP_NOTIFICATION_TYPE_CONTENT",
+            "priority": 261225010,
+            "startTime": "1798146000000",
+            "endTime": "1798729199000",
+            "assetId": "img_banner_full_exchange-anniv-half-comingup-261225",
+            "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
+        }
+    },
+    {
+        "id": "startup_noti-info-live-update-261225",
+        "data": {
+            "id": "startup_noti-info-live-update-261225",
+            "type": "StartupNotificationType_STARTUP_NOTIFICATION_TYPE_CONTENT",
+            "priority": 261225020,
+            "startTime": "1798164000000",
+            "endTime": "1798250399000",
+            "assetId": "img_banner_full_info-live-update-261225",
+            "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
+        }
+    },
+    {
+        "id": "startup_noti-shop-membership-270101",
+        "data": {
+            "id": "startup_noti-shop-membership-270101",
+            "type": "StartupNotificationType_STARTUP_NOTIFICATION_TYPE_CONTENT",
+            "priority": 261226010,
+            "startTime": "1798747200000",
+            "endTime": "1799006399000",
+            "assetId": "img_banner_full_shop-membership-missionpass-270101",
+            "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
+        }
+    },
+    {
+        "id": "startup_notification-gacha-daily-free10-261226",
+        "data": {
+            "id": "startup_notification-gacha-daily-free10-261226",
+            "type": "StartupNotificationType_STARTUP_NOTIFICATION_TYPE_CONTENT",
+            "conditionGroupId": "cd-gacha-daily-free10-261226-banner-end",
+            "priority": 261226020,
+            "startTime": "1798250400000",
+            "endTime": "1799697599000",
+            "assetId": "img_banner_full_gacha-daily-free10-261226",
+            "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
+        }
+    },
+    {
+        "id": "startup_notification-gacha-pickup-261226",
+        "data": {
+            "id": "startup_notification-gacha-pickup-261226",
+            "type": "StartupNotificationType_STARTUP_NOTIFICATION_TYPE_CONTENT",
+            "priority": 261226040,
+            "startTime": "1798250400000",
+            "endTime": "1799287199000",
+            "assetId": "img_banner_full_gacha-pickup-261226",
+            "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
+        }
     }
 ]

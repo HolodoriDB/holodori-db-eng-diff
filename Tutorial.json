@@ -183,6 +183,16 @@
         }
     },
     {
+        "type": 25,
+        "step": 1,
+        "data": {
+            "type": "TutorialType_TUTORIAL_TYPE_LIVE_PRACTICE",
+            "step": 1,
+            "navigationType": "TutorialNavigationType_TUTORIAL_NAVIGATION_TYPE_TIPS",
+            "tipsId": "tips-live_practice"
+        }
+    },
+    {
         "type": 1501,
         "step": 1,
         "data": {

@@ -170,6 +170,14 @@
         }
     },
     {
+        "tutorial_type": 24,
+        "data": {
+            "tutorialType": "TutorialType_TUTORIAL_TYPE_LIVE_NEGATIVE_SCROLL_SPEED",
+            "titleLangId": "la-feature_lock-live-negative-scroll-speed",
+            "unlockConditionGroupId": "cd-feature_lock-live_negative_scroll_speed"
+        }
+    },
+    {
         "tutorial_type": 501,
         "data": {
             "tutorialType": "TutorialType_TUTORIAL_TYPE_EXCHANGE_AREA01",
@@ -190,6 +198,7 @@
         "data": {
             "tutorialType": "TutorialType_TUTORIAL_TYPE_COOKING_PUZZLE",
             "titleLangId": "la-feature_lock-cooking_puzzle-title",
+            "descriptionLangId": "la-feature_lock_desc-cooking_puzzle",
             "viewConditionGroupId": "cd-quest_clear-quest-main-w1-01-11"
         }
     },
@@ -206,6 +215,7 @@
         "data": {
             "tutorialType": "TutorialType_TUTORIAL_TYPE_CIRCUIT",
             "titleLangId": "la-feature_lock-circuit-title",
+            "descriptionLangId": "la-feature_lock_desc-circuit",
             "viewConditionGroupId": "cd-quest_clear-quest-main-w1-02-02"
         }
     },
@@ -214,6 +224,7 @@
         "data": {
             "tutorialType": "TutorialType_TUTORIAL_TYPE_COMBO_CARD_GAME",
             "titleLangId": "la-feature_lock-combo_card_game-title",
+            "descriptionLangId": "la-feature_lock_desc-combo_card_game",
             "viewConditionGroupId": "cd-quest_clear-quest-main-w1-02-08"
         }
     },
@@ -222,6 +233,7 @@
         "data": {
             "tutorialType": "TutorialType_TUTORIAL_TYPE_CHASE",
             "titleLangId": "la-feature_lock-chase",
+            "descriptionLangId": "la-feature_lock_desc-chase",
             "viewConditionGroupId": "cd-perm-a01-chase"
         }
     },
@@ -230,6 +242,7 @@
         "data": {
             "tutorialType": "TutorialType_TUTORIAL_TYPE_SPLASH_BALL",
             "titleLangId": "la-feature_lock-splash_ball",
+            "descriptionLangId": "la-feature_lock_desc-splash_ball",
             "viewConditionGroupId": "cd-quest_clear-quest-main-w1-03-08"
         }
     },
@@ -238,6 +251,7 @@
         "data": {
             "tutorialType": "TutorialType_TUTORIAL_TYPE_SHOGI",
             "titleLangId": "la-feature_lock-shogi",
+            "descriptionLangId": "la-feature_lock_desc-shogi",
             "viewConditionGroupId": "cd-perm-a03-shogi"
         }
     },
@@ -247,6 +261,14 @@
             "tutorialType": "TutorialType_TUTORIAL_TYPE_MINI_GAME_CONVERT_REWARD_UP_STAMINA_AREA02_BET_COIN",
             "titleLangId": "la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title",
             "viewConditionGroupId": "cd-quest_clear-quest-main-w1-02-02"
+        }
+    },
+    {
+        "tutorial_type": 1102,
+        "data": {
+            "tutorialType": "TutorialType_TUTORIAL_TYPE_MINI_GAME_TRIAL_PLAY",
+            "titleLangId": "la-feature_lock-mini-game-trial-play",
+            "unlockConditionGroupId": "cd-feature_lock-mini-game-trial-play"
         }
     },
     {

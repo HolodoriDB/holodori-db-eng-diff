@@ -5,8 +5,7 @@
         "data": {
             "facilityId": "facility-a03-boat",
             "level": 1,
-            "descriptionLangId": "la-facility-a03-boat-description",
-            "order": 1
+            "descriptionLangId": "la-facility-a03-boat-description"
         }
     },
     {
@@ -16,7 +15,6 @@
             "facilityId": "facility-a03-boat",
             "level": 2,
             "descriptionLangId": "la-facility-a03-boat-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -38,7 +36,6 @@
             "facilityId": "facility-a03-boat",
             "level": 3,
             "descriptionLangId": "la-facility-a03-boat-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -55,7 +52,6 @@
             "facilityId": "facility-a03-boatshop",
             "level": 1,
             "descriptionLangId": "la-facility-a03-boatshop-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -71,8 +67,7 @@
         "data": {
             "facilityId": "facility-a03-buoy",
             "level": 1,
-            "descriptionLangId": "la-empty",
-            "order": 1
+            "descriptionLangId": "la-empty"
         }
     },
     {
@@ -81,8 +76,7 @@
         "data": {
             "facilityId": "facility-a03-entrance",
             "level": 1,
-            "descriptionLangId": "la-facility-a03-entrance-description",
-            "order": 1
+            "descriptionLangId": "la-facility-a03-entrance-description"
         }
     },
     {
@@ -92,7 +86,6 @@
             "facilityId": "facility-a03-fishingpond1",
             "level": 1,
             "descriptionLangId": "la-facility-a03-fishingpond1-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -109,7 +102,6 @@
             "facilityId": "facility-a03-fishingpond2",
             "level": 1,
             "descriptionLangId": "la-facility-a03-fishingpond2-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -131,7 +123,6 @@
             "facilityId": "facility-a03-fishingpond3",
             "level": 1,
             "descriptionLangId": "la-facility-a03-fishingpond3-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -153,7 +144,6 @@
             "facilityId": "facility-a03-fishingshop",
             "level": 1,
             "descriptionLangId": "la-facility-a03-fishingshop-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -175,7 +165,6 @@
             "facilityId": "facility-a03-glamping",
             "level": 1,
             "descriptionLangId": "la-facility-a03-glamping-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -197,7 +186,6 @@
             "facilityId": "facility-a03-livestage",
             "level": 1,
             "descriptionLangId": "la-facility-a03-livestage-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -219,7 +207,6 @@
             "facilityId": "facility-a03-resortshop",
             "level": 1,
             "descriptionLangId": "la-facility-a03-resortshop-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -241,7 +228,6 @@
             "facilityId": "facility-a03-stadium",
             "level": 1,
             "descriptionLangId": "la-facility-a03-stadium-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -263,7 +249,6 @@
             "facilityId": "facility-a03-station",
             "level": 1,
             "descriptionLangId": "la-facility-a03-station-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -280,7 +265,6 @@
             "facilityId": "facility-a03-station",
             "level": 2,
             "descriptionLangId": "la-facility-a03-station-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -307,7 +291,6 @@
             "facilityId": "facility-a03-station",
             "level": 3,
             "descriptionLangId": "la-facility-a03-station-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -334,7 +317,6 @@
             "facilityId": "facility-a03-station",
             "level": 4,
             "descriptionLangId": "la-facility-a03-station-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -361,7 +343,6 @@
             "facilityId": "facility-a03-station",
             "level": 5,
             "descriptionLangId": "la-facility-a03-station-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -388,7 +369,6 @@
             "facilityId": "facility-a03-watergun",
             "level": 1,
             "descriptionLangId": "la-facility-a03-watergun-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -404,8 +384,7 @@
         "data": {
             "facilityId": "facility-a03-whale",
             "level": 1,
-            "descriptionLangId": "la-facility-a03-whale-description",
-            "order": 1
+            "descriptionLangId": "la-facility-a03-whale-description"
         }
     },
     {
@@ -415,7 +394,6 @@
             "facilityId": "facility-a01-exchangebooth",
             "level": 2,
             "descriptionLangId": "la-facility-a01-exchangebooth-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -442,7 +420,6 @@
             "facilityId": "facility-a01-exchangebooth",
             "level": 3,
             "descriptionLangId": "la-facility-a01-exchangebooth-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -469,7 +446,6 @@
             "facilityId": "facility-a01-exchangebooth",
             "level": 4,
             "descriptionLangId": "la-facility-a01-exchangebooth-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -496,7 +472,6 @@
             "facilityId": "facility-a01-exchangebooth",
             "level": 5,
             "descriptionLangId": "la-facility-a01-exchangebooth-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -523,7 +498,6 @@
             "facilityId": "facility-a01-station",
             "level": 2,
             "descriptionLangId": "la-facility-a01-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -550,7 +524,6 @@
             "facilityId": "facility-a01-station",
             "level": 3,
             "descriptionLangId": "la-facility-a01-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -577,7 +550,6 @@
             "facilityId": "facility-a01-station",
             "level": 4,
             "descriptionLangId": "la-facility-a01-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -604,7 +576,6 @@
             "facilityId": "facility-a01-station",
             "level": 5,
             "descriptionLangId": "la-facility-a01-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -631,7 +602,6 @@
             "facilityId": "facility-a01-athletic",
             "level": 1,
             "descriptionLangId": "la-facility-a01-athletic-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -653,7 +623,6 @@
             "facilityId": "facility-a01-candystore",
             "level": 1,
             "descriptionLangId": "la-facility-a01-candystore-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -680,7 +649,6 @@
             "facilityId": "facility-a01-house",
             "level": 1,
             "descriptionLangId": "la-facility-a01-house-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -697,7 +665,6 @@
             "facilityId": "facility-a02-cranegame",
             "level": 1,
             "descriptionLangId": "la-facility-a02-cranegame-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -714,7 +681,6 @@
             "facilityId": "facility-a02-dancegame",
             "level": 1,
             "descriptionLangId": "la-facility-a02-dancegame-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -731,7 +697,6 @@
             "facilityId": "facility-a02-fightinggame",
             "level": 1,
             "descriptionLangId": "la-facility-a02-fightinggame-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -748,7 +713,6 @@
             "facilityId": "facility-a02-itemgacha",
             "level": 1,
             "descriptionLangId": "la-facility-a02-itemgacha-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -765,7 +729,6 @@
             "facilityId": "facility-a02-photobooth",
             "level": 1,
             "descriptionLangId": "la-facility-a02-photobooth-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -782,7 +745,6 @@
             "facilityId": "facility-a02-shootinggame",
             "level": 1,
             "descriptionLangId": "la-facility-a02-shootinggame-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -798,8 +760,7 @@
         "data": {
             "facilityId": "facility-a02-station",
             "level": 1,
-            "descriptionLangId": "la-facility-a02-station-description",
-            "order": 1
+            "descriptionLangId": "la-facility-a02-station-description"
         }
     },
     {
@@ -809,7 +770,6 @@
             "facilityId": "facility-a01-clocktower",
             "level": 1,
             "descriptionLangId": "la-facility-a01-clocktower-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -836,7 +796,6 @@
             "facilityId": "facility-a01-exchangebooth",
             "level": 1,
             "descriptionLangId": "la-facility-a01-exchangebooth-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -863,7 +822,6 @@
             "facilityId": "facility-a01-facerock",
             "level": 1,
             "descriptionLangId": "la-facility-a01-facerock-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -890,7 +848,6 @@
             "facilityId": "facility-a01-ferriswheel",
             "level": 1,
             "descriptionLangId": "la-facility-a01-ferriswheel-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -916,8 +873,7 @@
         "data": {
             "facilityId": "facility-a01-memoryboard",
             "level": 1,
-            "descriptionLangId": "la-facility-a01-memoryboard-description",
-            "order": 1
+            "descriptionLangId": "la-facility-a01-memoryboard-description"
         }
     },
     {
@@ -927,7 +883,6 @@
             "facilityId": "facility-a01-multiplay",
             "level": 1,
             "descriptionLangId": "la-facility-a01-multiplay-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -949,7 +904,6 @@
             "facilityId": "facility-a01-station",
             "level": 1,
             "descriptionLangId": "la-facility-a01-station-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -976,7 +930,6 @@
             "facilityId": "facility-a01-theater",
             "level": 1,
             "descriptionLangId": "la-facility-a01-theater-description",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -1003,7 +956,6 @@
             "facilityId": "facility-a02-station",
             "level": 2,
             "descriptionLangId": "la-facility-a02-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -1020,7 +972,6 @@
             "facilityId": "facility-a02-station",
             "level": 3,
             "descriptionLangId": "la-facility-a02-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -1037,7 +988,6 @@
             "facilityId": "facility-a02-station",
             "level": 4,
             "descriptionLangId": "la-facility-a02-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
@@ -1054,7 +1004,6 @@
             "facilityId": "facility-a02-station",
             "level": 5,
             "descriptionLangId": "la-facility-a02-station-lvup",
-            "order": 1,
             "consumptions": [
                 {
                     "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",

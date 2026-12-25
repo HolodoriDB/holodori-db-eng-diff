@@ -785,8 +785,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-fri-01"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -797,8 +796,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-mon-01"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -809,8 +807,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-sat-01"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -821,8 +818,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-sun-01"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -832,8 +828,7 @@
             "parkPermanenceId": "perm-chr-00015",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00015",
-            "characterParkQuestId": "quest-chr-00015"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00015"
         }
     },
     {
@@ -843,8 +838,7 @@
             "parkPermanenceId": "perm-chr-00016",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00016",
-            "characterParkQuestId": "quest-chr-00016"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00016"
         }
     },
     {
@@ -854,8 +848,7 @@
             "parkPermanenceId": "perm-chr-00017",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00017",
-            "characterParkQuestId": "quest-chr-00017"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00017"
         }
     },
     {
@@ -865,8 +858,7 @@
             "parkPermanenceId": "perm-chr-00018",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00018",
-            "characterParkQuestId": "quest-chr-00018"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00018"
         }
     },
     {
@@ -876,8 +868,7 @@
             "parkPermanenceId": "perm-chr-00019",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00019",
-            "characterParkQuestId": "quest-chr-00019"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00019"
         }
     },
     {
@@ -887,8 +878,7 @@
             "parkPermanenceId": "perm-chr-00027",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00027",
-            "characterParkQuestId": "quest-chr-00027"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00027"
         }
     },
     {
@@ -898,8 +888,7 @@
             "parkPermanenceId": "perm-chr-04002",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04002",
-            "characterParkQuestId": "quest-chr-04002"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04002"
         }
     },
     {
@@ -909,8 +898,7 @@
             "parkPermanenceId": "perm-chr-04003",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04003",
-            "characterParkQuestId": "quest-chr-04003"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04003"
         }
     },
     {
@@ -920,8 +908,7 @@
             "parkPermanenceId": "perm-chr-04007",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04007",
-            "characterParkQuestId": "quest-chr-04007"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04007"
         }
     },
     {
@@ -931,8 +918,7 @@
             "parkPermanenceId": "perm-chr-04010",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04010",
-            "characterParkQuestId": "quest-chr-04010"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04010"
         }
     },
     {
@@ -942,8 +928,7 @@
             "parkPermanenceId": "perm-chr-04012",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04012",
-            "characterParkQuestId": "quest-chr-04012"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04012"
         }
     },
     {
@@ -953,8 +938,7 @@
             "parkPermanenceId": "perm-chr-04013",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04013",
-            "characterParkQuestId": "quest-chr-04013"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04013"
         }
     },
     {
@@ -964,8 +948,7 @@
             "parkPermanenceId": "perm-chr-04014",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04014",
-            "characterParkQuestId": "quest-chr-04014"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04014"
         }
     },
     {
@@ -976,8 +959,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-advent"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -1030,8 +1012,7 @@
             "parkPermanenceId": "perm-chr-00001",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00001",
-            "characterParkQuestId": "quest-chr-00001"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00001"
         }
     },
     {
@@ -1041,8 +1022,7 @@
             "parkPermanenceId": "perm-chr-00002",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00002",
-            "characterParkQuestId": "quest-chr-00002"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00002"
         }
     },
     {
@@ -1052,8 +1032,7 @@
             "parkPermanenceId": "perm-chr-00004",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00004",
-            "characterParkQuestId": "quest-chr-00004"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00004"
         }
     },
     {
@@ -1063,8 +1042,7 @@
             "parkPermanenceId": "perm-chr-00005",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00005",
-            "characterParkQuestId": "quest-chr-00005"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00005"
         }
     },
     {
@@ -1074,8 +1052,7 @@
             "parkPermanenceId": "perm-chr-00006",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00006",
-            "characterParkQuestId": "quest-chr-00006"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00006"
         }
     },
     {
@@ -1085,8 +1062,7 @@
             "parkPermanenceId": "perm-chr-00007",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00007",
-            "characterParkQuestId": "quest-chr-00007"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00007"
         }
     },
     {
@@ -1096,8 +1072,7 @@
             "parkPermanenceId": "perm-chr-00010",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00010",
-            "characterParkQuestId": "quest-chr-00010"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00010"
         }
     },
     {
@@ -1107,8 +1082,7 @@
             "parkPermanenceId": "perm-chr-00011",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00011",
-            "characterParkQuestId": "quest-chr-00011"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00011"
         }
     },
     {
@@ -1118,8 +1092,7 @@
             "parkPermanenceId": "perm-chr-00012",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00012",
-            "characterParkQuestId": "quest-chr-00012"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00012"
         }
     },
     {
@@ -1129,8 +1102,7 @@
             "parkPermanenceId": "perm-chr-00013",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00013",
-            "characterParkQuestId": "quest-chr-00013"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00013"
         }
     },
     {
@@ -1140,8 +1112,7 @@
             "parkPermanenceId": "perm-chr-00014",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00014",
-            "characterParkQuestId": "quest-chr-00014"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00014"
         }
     },
     {
@@ -1238,8 +1209,7 @@
             "parkPermanenceId": "perm-chr-00021",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00021",
-            "characterParkQuestId": "quest-chr-00021"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00021"
         }
     },
     {
@@ -1249,8 +1219,7 @@
             "parkPermanenceId": "perm-chr-00022",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00022",
-            "characterParkQuestId": "quest-chr-00022"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00022"
         }
     },
     {
@@ -1260,8 +1229,7 @@
             "parkPermanenceId": "perm-chr-00023",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00023",
-            "characterParkQuestId": "quest-chr-00023"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00023"
         }
     },
     {
@@ -1271,8 +1239,7 @@
             "parkPermanenceId": "perm-chr-00026",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00026",
-            "characterParkQuestId": "quest-chr-00026"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00026"
         }
     },
     {
@@ -1282,8 +1249,7 @@
             "parkPermanenceId": "perm-chr-00028",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00028",
-            "characterParkQuestId": "quest-chr-00028"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00028"
         }
     },
     {
@@ -1293,8 +1259,7 @@
             "parkPermanenceId": "perm-chr-00030",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00030",
-            "characterParkQuestId": "quest-chr-00030"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00030"
         }
     },
     {
@@ -1304,8 +1269,7 @@
             "parkPermanenceId": "perm-chr-00031",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00031",
-            "characterParkQuestId": "quest-chr-00031"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00031"
         }
     },
     {
@@ -1315,8 +1279,7 @@
             "parkPermanenceId": "perm-chr-00032",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00032",
-            "characterParkQuestId": "quest-chr-00032"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00032"
         }
     },
     {
@@ -1326,8 +1289,7 @@
             "parkPermanenceId": "perm-chr-00034",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00034",
-            "characterParkQuestId": "quest-chr-00034"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00034"
         }
     },
     {
@@ -1337,8 +1299,7 @@
             "parkPermanenceId": "perm-chr-00035",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00035",
-            "characterParkQuestId": "quest-chr-00035"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00035"
         }
     },
     {
@@ -1348,8 +1309,7 @@
             "parkPermanenceId": "perm-chr-00036",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00036",
-            "characterParkQuestId": "quest-chr-00036"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00036"
         }
     },
     {
@@ -1359,8 +1319,7 @@
             "parkPermanenceId": "perm-chr-00037",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00037",
-            "characterParkQuestId": "quest-chr-00037"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00037"
         }
     },
     {
@@ -1370,8 +1329,7 @@
             "parkPermanenceId": "perm-chr-00039",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-00039",
-            "characterParkQuestId": "quest-chr-00039"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-00039"
         }
     },
     {
@@ -1381,8 +1339,7 @@
             "parkPermanenceId": "perm-chr-03001",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03001",
-            "characterParkQuestId": "quest-chr-03001"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03001"
         }
     },
     {
@@ -1392,8 +1349,7 @@
             "parkPermanenceId": "perm-chr-03002",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03002",
-            "characterParkQuestId": "quest-chr-03002"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03002"
         }
     },
     {
@@ -1403,8 +1359,7 @@
             "parkPermanenceId": "perm-chr-03003",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03003",
-            "characterParkQuestId": "quest-chr-03003"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03003"
         }
     },
     {
@@ -1414,8 +1369,7 @@
             "parkPermanenceId": "perm-chr-03004",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03004",
-            "characterParkQuestId": "quest-chr-03004"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03004"
         }
     },
     {
@@ -1425,8 +1379,7 @@
             "parkPermanenceId": "perm-chr-03005",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03005",
-            "characterParkQuestId": "quest-chr-03005"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03005"
         }
     },
     {
@@ -1436,8 +1389,7 @@
             "parkPermanenceId": "perm-chr-03006",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03006",
-            "characterParkQuestId": "quest-chr-03006"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03006"
         }
     },
     {
@@ -1447,8 +1399,7 @@
             "parkPermanenceId": "perm-chr-03007",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03007",
-            "characterParkQuestId": "quest-chr-03007"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03007"
         }
     },
     {
@@ -1458,8 +1409,7 @@
             "parkPermanenceId": "perm-chr-03008",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03008",
-            "characterParkQuestId": "quest-chr-03008"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03008"
         }
     },
     {
@@ -1469,8 +1419,7 @@
             "parkPermanenceId": "perm-chr-03009",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-03009",
-            "characterParkQuestId": "quest-chr-03009"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-03009"
         }
     },
     {
@@ -1480,8 +1429,7 @@
             "parkPermanenceId": "perm-chr-04001",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04001",
-            "characterParkQuestId": "quest-chr-04001"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04001"
         }
     },
     {
@@ -1491,8 +1439,7 @@
             "parkPermanenceId": "perm-chr-04015",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04015",
-            "characterParkQuestId": "quest-chr-04015"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04015"
         }
     },
     {
@@ -1502,8 +1449,7 @@
             "parkPermanenceId": "perm-chr-04016",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04016",
-            "characterParkQuestId": "quest-chr-04016"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04016"
         }
     },
     {
@@ -1513,8 +1459,7 @@
             "parkPermanenceId": "perm-chr-04017",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-04017",
-            "characterParkQuestId": "quest-chr-04017"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-04017"
         }
     },
     {
@@ -1524,8 +1469,7 @@
             "parkPermanenceId": "perm-chr-06002",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-06002",
-            "characterParkQuestId": "quest-chr-06002"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-06002"
         }
     },
     {
@@ -1535,8 +1479,7 @@
             "parkPermanenceId": "perm-chr-06003",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-06003",
-            "characterParkQuestId": "quest-chr-06003"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-06003"
         }
     },
     {
@@ -1546,8 +1489,7 @@
             "parkPermanenceId": "perm-chr-06004",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-06004",
-            "characterParkQuestId": "quest-chr-06004"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-06004"
         }
     },
     {
@@ -1557,8 +1499,7 @@
             "parkPermanenceId": "perm-chr-06005",
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PARK_CHARACTER_QUEST_START",
-            "beforeParkTalkGroupId": "park_talk-perm-chr-06005",
-            "characterParkQuestId": "quest-chr-06005"
+            "beforeParkTalkGroupId": "park_talk-perm-chr-06005"
         }
     },
     {
@@ -1718,8 +1659,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-gen_0-all_character_get"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -1730,8 +1670,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-gen_0-default"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -1742,8 +1681,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-thu-01"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -1754,8 +1692,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-tue-01"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {
@@ -1766,8 +1703,7 @@
             "actionNumber": 1,
             "type": "ParkActionType_PARK_ACTION_TYPE_PRESENT",
             "beforeParkTalkGroupId": "park_talk-perm-a01-present",
-            "afterParkTalkGroupId": "park_talk-perm-a01-present-after",
-            "presentRewardGroupId": "rd-park-present-wed-01"
+            "afterParkTalkGroupId": "park_talk-perm-a01-present-after"
         }
     },
     {

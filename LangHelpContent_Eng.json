@@ -143,7 +143,7 @@
         "id": "la-help_category-faq-game-2-text",
         "data": {
             "id": "la-help_category-faq-game-2-text",
-            "text": "You can play Minigames with friends by creating a Room.\n\n▼How to Create a Room\n[Dream Park] → [Game] → [To Multiplayer] → [Play together (Talk to the holomem inside of Fortune Network)] → [Create Room].\n\nAfter creating a Room and selecting a Minigame to play, the Room ID will be displayed.\nThe Room ID is required to join the Room, so please share it with your friends.\n* Your friend must also have the Minigame unlocked or they will be unable to play.\n\n▼How to Join a Room\n[Dream Park] → [Game] → [To Multiplayer] → [Play together (Talk to the holomem inside of Fortune Network)] → [Join Room]."
+            "text": "You can play Minigames with friends by creating a Room.\n\n▼How to Create a Room\n[Dream Park] → [Game] → [To Multiplayer] → [Play together (Talk to the holomem inside of Fortune Network)] → [Create Room].\n\nAfter creating a Room and selecting a Minigame to play, the Room ID will be displayed.\nThe Room ID is required to join the Room, so please share it with your friends.\n\n▼How to Join a Room\n[Dream Park] → [Game] → [To Multiplayer] → [Play together (Talk to the holomem inside of Fortune Network)] → [Join Multi Room]."
         }
     },
     {
@@ -199,7 +199,7 @@
         "id": "la-help_category-faq-live-4-text",
         "data": {
             "id": "la-help_category-faq-live-4-text",
-            "text": "When SLOW & FAST Display option is turned on and you mistime a Note tap, [SLOW] or [FAST] will be displayed.\n\nThe total number of SLOW & FAST is displayed on the Results screen.\n\nYou can turn SLOW & FAST Display ON & OFF by going to [Menu] → [Other] → [Live Config] → [Advanced] → [Display Guide] → [SLOW/FAST Display]"
+            "text": "When you set the [FAST/SLOW Display] option to [PERFECT & below] or [GREAT & below] and mistime a Note tap, [FAST] or [SLOW] will be displayed.\n\nThe total number of [FAST] and [SLOW] is displayed on the Results screen.\n\nBy going to [Menu] → [Others] → [Live Config] → [Advanced] → [Display Guide] → [FAST/SLOW Display], you can set the [FAST/SLOW Display] to [PERFECT & below] or [GREAT & below], or turn it off completely."
         }
     },
     {
@@ -255,7 +255,7 @@
         "id": "la-help_category-faq-others-2-text",
         "data": {
             "id": "la-help_category-faq-others-2-text",
-            "text": "To enjoy this game comfortably, we recommend playing within the recommended system requirements.\nIf your device does not meet the recommended requirements, some features or effects may not function properly, and you may not be able to enjoy smooth gameplay.\nPlease beware that if system requirements are not met, you may not be able to install the app or it will not perform correctly.\n\n■System Requirements\n▼iOS\nRecommended OS： iOS 16 or higher\nRecommended device: 6 GB of RAM or more (iPhone 14 and higher)\n\n▼iPadOS\nRecommended OS： iPadOS 16 or higher\nRecommended device: 6 GB of RAM or more\n\n▼Android\nRecommended OS： Android11 or higher\nRecommended device: 6 GB of RAM or more and a Snapdragon 8 Gen 1 or higher CPU.\n\n▼Steam\nOS: Windows® 11 64-bit\nProcessor: AMD Ryzen™ 5 3500 / Intel® Core™ i5-9400\nMemory: 8 GB\nGraphics: Radeon™ RX 580 Graphics / NVIDIA® GeForce® GTX 1060\n\n[Minimum System Requirements]\n▼iOS\nOS: iOS16 or more\nDevice: RAM 4GB or more (iPhone11 and upwards)\n\n▼iPadOS\nOS: iPadOS16 or more\nDevice: RAM 4GB or more\n\n▼Android\nOS： Android 11 or more\nDevice: RAM 4GB or more, Snapdragon 855 and upwards\n\n▼Steam\nOS: Windows® 10 64-bit\nProcessor: AMD Ryzen™ 3 1200 / Intel® Core™ i5-4430\nMemory: 8 GB\nGraphics: Radeon™ RX 370 Graphics / NVIDIA® GeForce® GTX 950\n\n※The minimum system requirements are intended for launching the game and performing basic gameplay.\n※They do not guarantee a smooth gameplay experience.\n※The recommended and minimum system requirements may be changed in the future due to updates (Last update: July 2026)"
+            "text": "To enjoy this game comfortably, we recommend playing within the recommended system requirements.\nIf your device does not meet the recommended requirements, some features or effects may not function properly, and you may not be able to enjoy smooth gameplay.\nPlease note that even if your device meets the recommended system requirements, the game may not function properly depending on factors such as device usage and network conditions.\n\n■System Requirements\n▼iOS\nRecommended OS： iOS 16 or higher\nRecommended device: 6 GB of memory (RAM) or more (iPhone 14 and higher)\n\n▼iPadOS\nRecommended OS： iPadOS 16 or higher\nRecommended device: 6 GB of memory (RAM) or more\n\n▼Android\nRecommended OS： Android11 or higher\nRecommended device: 6 GB of memory (RAM) or more and a Snapdragon 8 Gen 1 or higher CPU.\n\n▼Steam\nOS: Windows® 11 64-bit\nProcessor: AMD Ryzen™ 5 3500 / Intel® Core™ i5-9400\nMemory: 8 GB\nGraphics: Radeon™ RX 580 Graphics / NVIDIA® GeForce® GTX 1060\n\n[Minimum System Requirements]\n▼iOS\nOS: iOS16 or more\nDevice: 4 GB of memory (RAM) or more (iPhone11 and upwards)\n\n▼iPadOS\nOS: iPadOS16 or more\nDevice: 4 GB of memory (RAM) or more\n\n▼Android\nOS: Android 11 or more\nDevice: 4 GB of memory (RAM) or more, Snapdragon 855 and upwards\n\n▼Steam\nOS: Windows®  11 64-bit\nProcessor: AMD Ryzen 3 2200G or higher/Intel Core i3-8100 or higher\nMemory: 8G\nGraphics Card: Radeon RX 470/GTX 970\n\n*The minimum system requirements are intended for launching the game and performing basic gameplay.\n*They do not guarantee a smooth gameplay experience.\n*The recommended and minimum system requirements may be changed in the future due to updates (Last update: July 2026)"
         }
     },
     {
@@ -745,83 +745,97 @@
         "id": "la-help_category-help-creative-chart-10-text",
         "data": {
             "id": "la-help_category-help-creative-chart-10-text",
-            "text": "You can play your in-progress Chart by tapping [▶ PLAY].\nYou can play it by [moving play bar], [move the Chart] and [not scrolling].\n\nAlso, you can tap [l◀] to play from the beginning, tap the yellow flag symbol to start playing from a specified place (cue) in the Chart.\nYou can set cues by double tapping on the right side of the editor where the Notes numbers are displayed."
+            "text": "▼Estimated Difficulty\nA estimated difficulty level will be displayed based on the density of Notes.\nAny estimated difficulty level of 30 or higher is expressed as “Lv30+”.\nFor reference, the creator set the Chart level when saving.\n\n▼Statistics \nTap the[i] button next to Estimated Difficulty to display statistics of the in-creation Chart.\nYou can check the number of placed Notes in your Chart and total combo count.\nFurthermore, you can view the layout of all of the Notes in the Chart from full-screen view."
         }
     },
     {
         "id": "la-help_category-help-creative-chart-10-title",
         "data": {
             "id": "la-help_category-help-creative-chart-10-title",
-            "text": "Chart Creation [Play Settings]"
+            "text": "Chart Creation [Estimated Difficulty & Statistics]"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-11-text",
         "data": {
             "id": "la-help_category-help-creative-chart-11-text",
-            "text": "You can insert Chart templates of officially prepared Charts or one’s you’ve created yourself.\n\nYou can register up to 30 custom templates you’ve created for Charts.\nYou can register a Note by selecting it with the Select Tool and choosing [Make Template] from the Options menu.\n\nYou can also paste various Templates or delete Custom Templates by long pushing on the Editor menu. "
+            "text": "You can play your in-progress Chart by tapping [▶ PLAY].\nYou can play it by [moving play bar], [move the Chart] and [not scrolling].\n\nAlso, you can tap [l◀] to play from the beginning, tap the yellow flag symbol to start playing from a specified place (cue) in the Chart.\nYou can set cues by double tapping on the right side of the editor where the Notes numbers are displayed."
         }
     },
     {
         "id": "la-help_category-help-creative-chart-11-title",
         "data": {
             "id": "la-help_category-help-creative-chart-11-title",
-            "text": "Chart Creation [Templates]"
+            "text": "Chart Creation [Play Settings]"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-12-text",
         "data": {
             "id": "la-help_category-help-creative-chart-12-text",
-            "text": "By long-pressing the Editor menu and adjusting the Note speed multiplier, you can change the speed of Notes in a specific range of the Chart.\n\nFor example, it is possible to temporarily slow it down or to make it appear as if the Chart has momentarily stopped."
+            "text": "You can insert Chart templates of officially prepared Charts or one’s you’ve created yourself.\n\nYou can register up to 30 custom templates you’ve created for Charts.\nYou can register a Note by selecting it with the Select Tool and choosing [Make Template] from the Options menu.\n\nYou can also paste various Templates or delete Custom Templates by long pushing on the Editor menu. "
         }
     },
     {
         "id": "la-help_category-help-creative-chart-12-title",
         "data": {
             "id": "la-help_category-help-creative-chart-12-title",
-            "text": "Chart Creation [Notes Speed Multiplier]"
+            "text": "Chart Creation [Templates]"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-13-text",
         "data": {
             "id": "la-help_category-help-creative-chart-13-text",
-            "text": "By selecting the gear icon, you can adjust detailed settings while creating a Chart.\n\n▼Music Volume\nYou can adjust the music volume on the create menu.\n\n▼Note Sound Effect Volume\nYou can adjust the volume of the Sound Effects when notes are placed.\n\n▼Note Height\nYou can adjust the Note height on the create menu.\n\n▼Decorative Note Frame Display\nYou can configure the frame display setting for decorative Notes on the create menu.\n\n▼Display Chart Reference\nIf there is a Chart you are using as a reference, you can turn referring display to ON/OFF.\nBy turning this ON, the Chart from you are referencing will be displayed faintly in the center of the create menu.\n\n▼Autosave\nYou can set autosave to ON/OFF on the create menu.\n*Please note that autosave will not be performed if the Chart cannot be saved or published, such as when no Notes have been placed.\n\n▼BGM\nYou can set the dedicated BGM to ON/OFF in the create menu."
+            "text": "By long-pressing the Editor menu and adjusting the Note speed multiplier, you can change the speed of Notes in a specific range of the Chart.\n\nFor example, it is possible to temporarily slow it down or to make it appear as if the Chart has momentarily stopped."
         }
     },
     {
         "id": "la-help_category-help-creative-chart-13-title",
         "data": {
             "id": "la-help_category-help-creative-chart-13-title",
-            "text": "Chart Creation [Other Settings]"
+            "text": "Chart Creation [Notes Speed Multiplier]"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-14-text",
         "data": {
             "id": "la-help_category-help-creative-chart-14-text",
-            "text": "You can Play Test by tapping [▶ PLAY].\nIn Play Test, you can select either Manual Play or Auto-Play.\nYou can also play the Song from the beginning or from a specified cue position."
+            "text": "By selecting the gear icon, you can adjust detailed settings while creating a Chart.\n\n▼Music Volume\nYou can adjust the music volume in the Create menu.\n\n▼Note Sound Effect Volume\nYou can adjust the volume of the Sound Effects when notes are placed.\n\n▼Note Height\nYou can adjust the Note height on the create menu.\n\n▼Edit Lane Width\nYou can adjust the width of the lanes.\n* This setting may be unavailable depending on your device's screen size and aspect ratio. The available adjustment range may also vary.\n\n▼24 Division Lane\nDivides the lanes into 24 sections for Note placement.\n* Only Decoration Notes and Damage Notes can be placed at a width of 1/24.\n\n▼Decorative Note Frame Display\nYou can configure the frame display setting for decorative Notes on the create menu.\n\n▼Display Chart\nIf there is a Chart you are using as a reference, you can turn referring display to ON/OFF.\nBy turning this ON, the Chart you are referencing will be displayed faintly in the center of the create menu.\n\n▼Autosave\nYou can set autosave to ON/OFF on the create menu.\nPlease note that autosave will not be performed if the Chart cannot be saved or published, such as when no Notes have been placed.\n\n▼BGM\nYou can set the dedicated BGM to ON/OFF in the create menu."
         }
     },
     {
         "id": "la-help_category-help-creative-chart-14-title",
         "data": {
             "id": "la-help_category-help-creative-chart-14-title",
-            "text": "Chart Creation [Play Test]"
+            "text": "Chart Creation [Other Settings]"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-15-text",
         "data": {
             "id": "la-help_category-help-creative-chart-15-text",
-            "text": "You can save and publish Charts you’ve created from [File].\nPlease note that saving will not publish your creation.\nWhen publishing, you can set Titles, Thumbnail, Chart difficultly level and more.\nKeep in mind that it may take some time for your published chart to appear in the New and Popular lists.\n\n▼Titles\nYou can attach Titles to Charts you’ve created.\n\n▼Difficulty Level\nYou can set the difficulty level of Charts.\n\n▼Thumbnails\nYou can set a thumbail for the Chart by taking an image of a section.\n\n▼Tags\nYou can set two tags from the following: [Beginner], [Advanced], [Classic], [Funny], [Drawing], or [Challengers Wanted]\n\n▼Types\nThe type is automatically set when there are Damage Notes, or when three or more Notes need to be pressed simultaneously.\n\n▼Play Visibility\nYou can set the ability to play created Charts to either be [Public (All)], [Friends], [People Who Know the Chart ID], or [Private].\n\n▼Chart Referencing\nYou can set the ability to reference created Charts to either be [Public (All)], [Friends], [People Who Know the Chart ID], or [Private]."
+            "text": "You can Play Test by tapping [▶ PLAY].\nIn Play Test, you can select either Manual Play or Auto-Play.\nYou can also play the Song from the beginning or from a specified cue position."
         }
     },
     {
         "id": "la-help_category-help-creative-chart-15-title",
         "data": {
             "id": "la-help_category-help-creative-chart-15-title",
+            "text": "Chart Creation [Play Test]"
+        }
+    },
+    {
+        "id": "la-help_category-help-creative-chart-16-text",
+        "data": {
+            "id": "la-help_category-help-creative-chart-16-text",
+            "text": "You can save and publish Charts you've created from [File].\nPlease note that saving will not publish your creation.\nWhen publishing, you can set Titles, Thumbnail, Chart difficulty level, and more.\nKeep in mind that it may take some time for your published Chart to appear in the New and Popular lists.\n\n▼Titles\nYou can attach Titles to Charts you've created.\n\n▼Comment\nAdd a comment to your Chart.\n\n▼Difficulty Level\nYou can set the difficulty level of Charts.\n\n▼Thumbnails\nYou can set a thumbail for the Chart by taking an image of a section.\n\n▼Tags\nYou can set two tags from the following: \"Beginner\", \"Advanced\", \"Classic\", \"Funny\", \"Drawing\", or \"Challengers Wanted\"\n\n▼Types\nThe type is automatically set when there are Damage Notes, or when three or more Notes need to be pressed simultaneously.\n\n▼Play Visibility\nYou can set the ability to play created Charts to either be \"Public (All)\", \"Friends\", \"People Who Know the Chart ID\", or \"Private\".\n\n▼Chart Referencing\nYou can set the ability to reference created Charts to either be \"Public (All)\", \"Friends\", \"People Who Know the Chart ID\", or \"Private\"."
+        }
+    },
+    {
+        "id": "la-help_category-help-creative-chart-16-title",
+        "data": {
+            "id": "la-help_category-help-creative-chart-16-title",
             "text": "Chart Creation [Publishing]"
         }
     },
@@ -885,7 +899,7 @@
         "id": "la-help_category-help-creative-chart-6-text",
         "data": {
             "id": "la-help_category-help-creative-chart-6-text",
-            "text": "▼Regular Notes\nYou can position regular Notes.\n\n▼Accent Notes\nYou can place yellow accent notes that produce a different tap sound and are more likely to result in PERFECTs.\n\nWhen an Accent Note is selected, tap a placed Note to change it into an Accent Note. Tap an Accent Note to change it back into a regular Note.\nYou can also tap a Long Note to change it into an Accent Long Note, and tap an Accent Long Note to change it back into a Long Note.\nBut there’s more! Tap a Flick Note to change it into an Accent Flick Note, and tap an Accent Flick Note to change it back into a Flick Note.\n\n▼Flick Notes\nYou can position Flick Notes.\n\nWhen a Flick Note is selected, tap a placed Note to change it into a Flick Note. Tap a Flick Note to change it back into a regular Note.\nYou can also tap the end of a Long Note to change it into a Flick Note. Tap the end of a Long Note with a Flick Note to change it back to a normal Long Note.\nBut there’s more! Tap an Accent Note to change it into an Accent Flick Note, and tap an Accent Flick Note to change it back into an Accent Note.\n\n▼Long Notes\nYou can position Long Notes.\n* For details, please go to [Chart Creation [Long Notes & Mid Notes ]]\n\n▼Mid Notes\nYou can position Mid Notes between the start and end points of Long Notes.\n* For details, please go to [Chart Creation [Long Notes & Mid Notes ]]\n\n▼Decoration Notes\nYou can position Decoration Notes that don't need to be tapped because of their appearance.\nYou can position them like Long Notes.\nAdditionally, you can change the color of Decoration Notes.\n\n▼Damage Notes\nYou can place Damage Notes that interupt your combo and reduce your LIFE when touched."
+            "text": "▼Regular Notes\nYou can insert regular Notes.\n\n▼Accent Notes\nYou can insert yellow accent notes that produce a different tap sound and are more likely to result in PERFECTs.\n\nWhen an Accent Note is selected, tap the Regular Note that had been placed to change it into an Accent Note. Tap an Accent Note to change it back into a regular Note.\nYou can also tap a Long Note to change it into an Accent Long Note, and tap an Accent Long Note to change it back into a Long Note.\nTap a Flick Note to change it into an Accent Flick Note, and tap an Accent Flick Note to change it back into a Flick Note.\n\n▼Flick Notes\nYou can position Flick Notes.\n\nWhen a Flick Note is selected, tap a Note that you have added to change it into a Flick Note. Tap a Flick Note to change it back into a regular Note.\nYou can also tap the end of a Long Note to change it into a Flick Note. Tap the end of a Long Note with a Flick Note to change it back to a normal Long Note.\nTap an Accent Note to change it into an Accent Flick Note, and tap an Accent Flick Note to change it back into an Accent Note.\n　　\n▼Long Notes\nYou insert Long Notes.\n* For details, please refer to \"Chart Creation [Long Notes & Mid Notes]\".\n\n▼Mid Notes\nYou can insert Mid Notes between the start and end points of Long Notes.\n* For details, please refer to \"Chart Creation [Long Notes & Mid Notes]\".\n\n▼Decoration Notes\nYou can insert Decoration Notes for appearance purposes that do not need to be tapped.\nYou can insert them like Long Notes, change their colors and apply gradients, and even adjust how their width narrows with the Left, Center, and Right convergence options.\n\n▼Damage Notes\nYou can insert Damage Notes that interrupt your combo and reduce your health when touched."
         }
     },
     {
@@ -913,28 +927,28 @@
         "id": "la-help_category-help-creative-chart-8-text",
         "data": {
             "id": "la-help_category-help-creative-chart-8-text",
-            "text": "You can open the Note Options by selecting a Note with the Select Tool.\nYou can copy and paste Notes in the Options.\nYou can also register multiple selected notes as a Template, flip them horizontally or vertically.\n\nYou can copy and paste the Notes you've selected by long-pressing the Editor as either normal or inversed."
+            "text": "You can also place and configure these and other elements on three different layers.\nNotes appear in front of or behind one another according to their layer order, and you can even set a separate scroll speed for each layer!"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-8-title",
         "data": {
             "id": "la-help_category-help-creative-chart-8-title",
-            "text": "Chart Creation [Options]"
+            "text": "Chart Creation [Layers]"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-9-text",
         "data": {
             "id": "la-help_category-help-creative-chart-9-text",
-            "text": "▼Estimated Difficulty\nA estimated difficulty level will be displayed based on the density of Notes.\nAny estimated difficulty level of 30 or higher is expressed as “Lv30+”.\nFor reference, the creator set the Chart level when saving.\n\n▼Statistics \nTap the[i] button next to Estimated Difficulty to display statistics of the in-creation Chart.\nYou can check the number of placed Notes in your Chart and total combo count.\nFurthermore, you can view the layout of all of the Notes in the Chart from full-screen view."
+            "text": "You can open the Note Options by selecting a Note with the Select Tool.\nYou can copy and paste Notes in the Options.\nYou can also register multiple selected notes as a Template, flip them horizontally or vertically.\n\nYou can copy and paste the Notes you've selected by long-pressing the Editor as either normal or inversed."
         }
     },
     {
         "id": "la-help_category-help-creative-chart-9-title",
         "data": {
             "id": "la-help_category-help-creative-chart-9-title",
-            "text": "Chart Creation [Estimated Difficulty & Statistics]"
+            "text": "Chart Creation [Options]"
         }
     },
     {
@@ -963,6 +977,20 @@
         "data": {
             "id": "la-help_category-help-exchange-2-title",
             "text": "Mega Sphere Coin Exchange"
+        }
+    },
+    {
+        "id": "la-help_category-help-exchange-3-text",
+        "data": {
+            "id": "la-help_category-help-exchange-3-text",
+            "text": "In the Ichijou VIP Lounge, you can exchange Soda Pop Coins for various items.\nYou can also convert Minigame Boosts into Soda Pop Coins.\n\nAdditionally, you can use Soda Pop Coins to convert Training Items you own into other colors."
+        }
+    },
+    {
+        "id": "la-help_category-help-exchange-3-title",
+        "data": {
+            "id": "la-help_category-help-exchange-3-title",
+            "text": "Ichijou VIP Lounge"
         }
     },
     {
@@ -1022,6 +1050,20 @@
         }
     },
     {
+        "id": "la-help_category-help-game-10-text",
+        "data": {
+            "id": "la-help_category-help-game-10-text",
+            "text": "Puka Puka Fight is a Minigame in which you control holomems with different roles and aim to knock your opponent’s Leader into the water.\nYou win by either knocking your opponent’s Leader into the water or scoring a Try with your own Leader.\n\nYou can earn rewards based on the outcome of each match.\nThere are two game modes: Solo Play and Multiplayer. Multiplayer mode supports up to two players.\n\nFor more details, select [?] on the Puka Puka Fight main screen to view the How to Play guide.\n\n▼ Supervision\nPuka Puka Fight uses the game rules of Dobutsu Shogi.\nGame design of Dobutsu Shogi and supervision of Puka Puka Fight: Madoka Kitao"
+        }
+    },
+    {
+        "id": "la-help_category-help-game-10-title",
+        "data": {
+            "id": "la-help_category-help-game-10-title",
+            "text": "Puka Puka Fight"
+        }
+    },
+    {
         "id": "la-help_category-help-game-2-text",
         "data": {
             "id": "la-help_category-help-game-2-text",
@@ -1039,98 +1081,98 @@
         "id": "la-help_category-help-game-3-text",
         "data": {
             "id": "la-help_category-help-game-3-text",
-            "text": "Hoppin' Rope is a Minigame where you jump as many times as you can while trying to avoid being hit by the swinging rope.\nIn Multiplayer, you can co-op with up to 5 players.\n\nFor details on Hoppin’ Rope, please tap on [?] from the TOP menu."
+            "text": "You can play a Minigame's trial version even if you haven't met its unlock requirements.\n\nTrial versions do not use Minigame Boosts.\nAny MODE unlocked in the trial version carries over to the full version.\n\n▼Important Notes:\n・No rewards can be earned.\n・Scores are not recorded.\n・Results do not count toward rankings.\n・Achievements tied to placements or results cannot be completed.\nExample:\nFirst-place finishes in Mega Circuit\nFirst-place finishes in Pokajan!\nGet 3 cards of the same color in Pokajan!\nTimes you've been Pokajan'd"
         }
     },
     {
         "id": "la-help_category-help-game-3-title",
         "data": {
             "id": "la-help_category-help-game-3-title",
-            "text": "Hoppin' Rope"
+            "text": "Trial Versions"
         }
     },
     {
         "id": "la-help_category-help-game-4-text",
         "data": {
             "id": "la-help_category-help-game-4-text",
-            "text": "Collect Cooking is a puzzle game where you try to collect specific ingredients and cook within a time limit. \nThis can only be played solo.\n\nFor details on Collect Cooking, please tap on [?] from the TOP menu."
+            "text": "Hoppin' Rope is a Minigame where you jump as many times as you can while trying to avoid being hit by the swinging rope.\nIn Multiplayer, you can co-op with up to 5 players.\n\nFor details on Hoppin’ Rope, please tap on [?] from the TOP menu."
         }
     },
     {
         "id": "la-help_category-help-game-4-title",
         "data": {
             "id": "la-help_category-help-game-4-title",
-            "text": "Collect Cooking"
+            "text": "Hoppin' Rope"
         }
     },
     {
         "id": "la-help_category-help-game-5-text",
         "data": {
             "id": "la-help_category-help-game-5-text",
-            "text": "Mega Circuit is an obstacle course racing game for up to 16 players.\nThis can only be played in multiplayer.\n\nFor details on Mega Circuit, please tap on [?] from the TOP menu."
+            "text": "Collect Cooking is a puzzle game where you try to collect specific ingredients and cook within a time limit. \nThis can only be played solo.\n\nFor details on Collect Cooking, please tap on [?] from the TOP menu."
         }
     },
     {
         "id": "la-help_category-help-game-5-title",
         "data": {
             "id": "la-help_category-help-game-5-title",
-            "text": "Mega Circuit"
+            "text": "Collect Cooking"
         }
     },
     {
         "id": "la-help_category-help-game-6-text",
         "data": {
             "id": "la-help_category-help-game-6-text",
-            "text": "Pokajan! is a 4-player card game.\nCreate winning hands by combining cards in your hand, which earn you bonuses.\n\nFor details on Pokajan!, please tap on [?] from the TOP menu."
+            "text": "Mega Circuit is an obstacle course racing game for up to 16 players.\nThis can only be played in multiplayer.\n\nFor details on Mega Circuit, please tap on [?] from the TOP menu."
         }
     },
     {
         "id": "la-help_category-help-game-6-title",
         "data": {
             "id": "la-help_category-help-game-6-title",
-            "text": "Pokajan!"
+            "text": "Mega Circuit"
         }
     },
     {
         "id": "la-help_category-help-game-7-text",
         "data": {
             "id": "la-help_category-help-game-7-text",
-            "text": "Shadowbound Chase is a tag-style minigame where players split into two teams: the Prank Gang and the Patrol Squad.\nThe Prank Gang wins by unlocking the required number of facilities without getting caught by the Patrol Squad. The Patrol Squad wins by preventing the facilities from being unlocked until time runs out, or by catching the opposing team and putting every one of them into custody.\nRewards are earned based on your score, regardless of whether you win or lose.\n\nThis minigame is available only in Multiplayer and supports up to 10 players.\n\nFor more details, select [?] on the title screen and check the How to Play guide."
+            "text": "Pokajan! is a 4-player card game.\nCreate winning hands by combining cards in your hand, which earn you bonuses.\n\nFor details on Pokajan!, please tap on [?] from the TOP menu."
         }
     },
     {
         "id": "la-help_category-help-game-7-title",
         "data": {
             "id": "la-help_category-help-game-7-title",
-            "text": "About Shadowbound Chase"
+            "text": "Pokajan!"
         }
     },
     {
         "id": "la-help_category-help-game-8-text",
         "data": {
             "id": "la-help_category-help-game-8-text",
-            "text": "Splash Ball is an water-based Minigame where three teams of three players steer boats and work together to shoot the ball into the opposing teams' goals.\nThe game ends when either team reaches the target score, falls down to zero points, or the time limit is reached.\nRewards can be earned based on your personal score and team ranking.\nThe only Play Mode is Multiplayer, and you can play with up to 9 players.\n\nFor details on Splash Ball, please tap [?] in the TOP menu."
+            "text": "Shadowbound Chase is a tag-style minigame where players split into two teams: the Prank Gang and the Patrol Squad.\nThe Prank Gang wins by unlocking the required number of facilities without getting caught by the Patrol Squad. The Patrol Squad wins by preventing the facilities from being unlocked until time runs out, or by catching the opposing team and putting every one of them into custody.\nRewards are earned based on your score, regardless of whether you win or lose.\n\nThis minigame is available only in Multiplayer and supports up to 10 players.\n\nFor more details, select [?] on the title screen and check the How to Play guide."
         }
     },
     {
         "id": "la-help_category-help-game-8-title",
         "data": {
             "id": "la-help_category-help-game-8-title",
-            "text": "Splash Ball"
+            "text": "About Shadowbound Chase"
         }
     },
     {
         "id": "la-help_category-help-game-9-text",
         "data": {
             "id": "la-help_category-help-game-9-text",
-            "text": "Puka Puka Fight is a Minigame in which you control holomems with different roles and aim to knock your opponent’s Leader into the water.\nYou win by either knocking your opponent’s Leader into the water or scoring a Try with your own Leader.\n\nYou can earn rewards based on the outcome of each match.\nThere are two game modes: Solo Play and Multiplayer. Multiplayer mode supports up to two players.\n\nFor more details, select [?] on the Puka Puka Fight main screen to view the How to Play guide.\n\n▼ Supervision\nPuka Puka Fight uses the game rules of Dobutsu Shogi.\nGame design of Dobutsu Shogi and supervision of Puka Puka Fight: Madoka Kitao"
+            "text": "Splash Ball is an water-based Minigame where three teams of three players steer boats and work together to shoot the ball into the opposing teams' goals.\nThe game ends when either team reaches the target score, falls down to zero points, or the time limit is reached.\nRewards can be earned based on your personal score and team ranking.\nThe only Play Mode is Multiplayer, and you can play with up to 9 players.\n\nFor details on Splash Ball, please tap [?] in the TOP menu."
         }
     },
     {
         "id": "la-help_category-help-game-9-title",
         "data": {
             "id": "la-help_category-help-game-9-title",
-            "text": "Puka Puka Fight"
+            "text": "Splash Ball"
         }
     },
     {
@@ -1613,56 +1655,98 @@
         "id": "la-help_category-help-rhythm-10-text",
         "data": {
             "id": "la-help_category-help-rhythm-10-text",
-            "text": "Live Boost can be activated before beginning a Live.\nThe more Live Boost you use, the bigger increase of Rewards and Member EXP you can earn.\n* Live Boosts are consumed at the Results menu. If a Live is cancelled by any reason, they will not be consumed.\n\n1 Live Boost is recovered every 45 minutes; up to a maximum of 10.\nYou can convert Live Stamina Drinks and Diamonds to Live Boosts.\nConverting using Live Stamina Drinks or Diamonds is possible up to a maximum of 99."
+            "text": "In the Song Shop, you exchange Music Discs for songs!\nSongs you exchange can then be played in Live!\n\nMusic Discs can be obtained in places like Main Quests."
         }
     },
     {
         "id": "la-help_category-help-rhythm-10-title",
         "data": {
             "id": "la-help_category-help-rhythm-10-title",
-            "text": "Live Boost"
+            "text": "Song Shop"
         }
     },
     {
         "id": "la-help_category-help-rhythm-11-text",
         "data": {
             "id": "la-help_category-help-rhythm-11-text",
-            "text": "You can play with up to 5 other players in Multiplayer Live.\nThese are the following Multiplayer modes.\n\n▼Multiplayer Live Menu\n・Free Mode: Random matchmaking where anyone can join.\n・Graded Mode: only players above a certain Unit Score can join, matching with players with similar Unit Score.\n・Create a Room: a room that only invited players or enter the Room ID can join.\n\nSongs are randomly selected from the songs chosen by each player.\n\nAlso, there is Secret Mode in Multiplayer; turning ON will hide Player Name and Profile from other players.\n* Cannot be used in Private Rooms."
+            "text": "Live Boost can be activated before beginning a Live.\nThe more Live Boost you use, the bigger increase of Rewards and Member EXP you can earn.\n* Live Boosts are consumed at the Results menu. If a Live is cancelled by any reason, they will not be consumed.\n\n1 Live Boost is recovered every 45 minutes; up to a maximum of 10.\nYou can convert Live Stamina Drinks and Diamonds to Live Boosts.\nConverting using Live Stamina Drinks or Diamonds is possible up to a maximum of 99."
         }
     },
     {
         "id": "la-help_category-help-rhythm-11-title",
         "data": {
             "id": "la-help_category-help-rhythm-11-title",
-            "text": "Multiplayer Live"
+            "text": "Live Boost"
         }
     },
     {
         "id": "la-help_category-help-rhythm-12-text",
         "data": {
             "id": "la-help_category-help-rhythm-12-text",
-            "text": "In Auto Live, you can use Auto-play Tickets to play Live automatically.\nYou can turn [AUTO] to ON in the Unit Setup menu before starting a Live.\n\nIn Auto Live mode, scoring is based solely on the [AUTO] setting, and no Score Bonus is awarded for combos.\nAlso, the Results screen does not display any judgment scores.\n\n* There are Achievements that cannot be completed in Auto Live."
+            "text": "Practice Mode is exclusive to Solo Live and lets you play a Live to the end, even if your Life reaches 0.\nYou can access it using the \"Practice\" button on the Solo Live deck screen.\n\nLive Boosts will not be used, and the results are neither saved nor counted toward your play records.\n\nThe following features are available in Practice Mode.\nOnly some can be used during play, but all of them will be available while in Pause.\n\n▼Auto-Play\nTurns Auto-Play ON or OFF.\n\n▼Rewind / Skip\nMove backward or forward in increments of 1 or 5 seconds.\nYou can also return to the beginning of the song.\n\n▼Start and End Points Placement\nYou can set start and end flags to practice a specific section repeatedly.\nDuring play, tap the flag icon to set the start point, then tap it again to set the end point.\nYou can also position the flags directly on the seek bar while in Pause.\n\n▼Input Visualization\nTurn this option ON if you wish to see where you are tapping or pressing on the screen.\n\n▼Playback Speed\nChanges the playback speed. At any speed other than 1.0x, a metronome will play instead of the song.\n* Metronome volume follows the \"SFX Volume\" setting in Live Settings."
         }
     },
     {
         "id": "la-help_category-help-rhythm-12-title",
         "data": {
             "id": "la-help_category-help-rhythm-12-title",
-            "text": "Auto Live"
+            "text": "Practice Mode"
         }
     },
     {
         "id": "la-help_category-help-rhythm-13-text",
         "data": {
             "id": "la-help_category-help-rhythm-13-text",
-            "text": "Challenge Live is a Live mode where you take on Set Pieces at each Stage and aim to reach the Target Score.\nWhen you reach the Target Score, the Stage is cleared, you earn rewards, and move on to the next Stage.\n* Stages you have already cleared cannot be replayed.\n\nWhen you include different Bonus Members set for each Stage in your formation, Bonus Effects will be applied, and your Unit Score will increase.\nWhen a Bonus Effect is applied, “+[Bonus Effect Value]” will be displayed at the bottom of the Unit Score.\n* The Bonus Effect Value is not added to the total Unit Score displayed.\n* The Unit Score with the added Bonus Effect Value does not count toward Achievement requirements.\n* Scores that do not include Bonus Effects from Bonus Members are recorded as each Song's High Score.\n\nFor more details, please tap on [?] from Challenge Live's TOP menu."
+            "text": "Up to five players can play Multiplayer Live at a time.\nThese are the following Multiplayer modes.\n\n▼Multiplayer Live Menu\n・Free Mode: Random matchmaking where anyone can join.\n・Graded Mode: Only players above a certain Unit Score can join, matching you with players with similar Unit Score.\n・Normal: Create a room that only invited players or players who enter the Room ID can join.\n・Variety Battle: Compete using five battle modes and customizable settings. Create a room that only invited players or players who enter the Room ID can join.\n\nSongs are randomly selected from the Songs chosen by each player.\n\nTurning Secret Mode ON in Multiplayer will hide Player Name and Profile from other players.\n* This cannot be used in Private Room."
         }
     },
     {
         "id": "la-help_category-help-rhythm-13-title",
         "data": {
             "id": "la-help_category-help-rhythm-13-title",
-            "text": "Challenge Live"
+            "text": "Multiplayer Live"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-14-text",
+        "data": {
+            "id": "la-help_category-help-rhythm-14-text",
+            "text": "In Auto Live, you can use Auto-play Tickets to play Live automatically.\nYou can turn [AUTO] to ON in the Unit Setup menu before starting a Live.\n\nIn Auto Live mode, scoring is based solely on the [AUTO] setting, and no Score Bonus is awarded for combos.\nAlso, the Results screen does not display any judgment scores.\n\n* There are Achievements that cannot be completed in Auto Live."
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-14-title",
+        "data": {
+            "id": "la-help_category-help-rhythm-14-title",
+            "text": "Auto Live"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-15-text",
+        "data": {
+            "id": "la-help_category-help-rhythm-15-text",
+            "text": "Challenge Live is content where you take on Set Pieces for each Stage and aim to reach the Target Score.\nIf you reach the Target Score, the Stage is cleared, you earn rewards, and move on to the next stage.\n*Stages you have already cleared cannot be replayed.\n\nIf you include different Bonus Members set for each Stage in your formation, Bonus Effects will be applied and your Unit Score will increase.\nWhen a Bonus Effect is applied, “+[Bonus Effect Value]” will be displayed at the bottom of the Unit Score.\n*The Bonus Effect Value is not added to the total Unit Score displayed.\n*The Unit Score with the added Bonus Effect Value does not count toward Achievement requirements.\n* Scores that do not include Bonus Effects from Bonus Members are recorded as things like each song's High Score.\n\nFor more details, please tap on [?] from Challenge Live's TOP menu."
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-15-title",
+        "data": {
+            "id": "la-help_category-help-rhythm-15-title",
+            "text": "About Challenges"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-16-text",
+        "data": {
+            "id": "la-help_category-help-rhythm-16-text",
+            "text": "Variety Battle is a private room feature that lets you compete using five battle modes and customizable settings.\nYou can play both Official Charts and Created Charts.\n\n▼Five Available Modes\nScore Battle:\nCompete regardless of team formation or Skill Effects.\n\nCasual Technical Battle:\nThe player with the best accuracy wins! Accuracy is judged up to PERFECT.\n\nTechnical Battle:\nThe player with the best accuracy wins! Accuracy is judged up to PERFECT+ which requires greater accuracy than PERFECT.\n\nMiss Count Battle:\nThe player with the fewest misses wins.\nOnly MISS judgments are counted.\n\nSurvival Battle:\nThe player with the most LIFE remaining wins.\nWhen LIFE reaches 0, the player who survives longest wins."
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-16-title",
+        "data": {
+            "id": "la-help_category-help-rhythm-16-title",
+            "text": "Variety Battle"
         }
     },
     {
@@ -1683,7 +1767,7 @@
         "id": "la-help_category-help-rhythm-3-text",
         "data": {
             "id": "la-help_category-help-rhythm-3-text",
-            "text": "Notes are the icons that travel down the lanes during a Live.\nThe Notes travel down the lane and you are judged on your timing and action when they overlap at the hit lane.\n\nThere are different types of judgment; PERFECT, GREAT, GOOD, BAD and MISS, which affect your score and combo.\nGREAT and above will increase your combo, whereas GOOD, BAD and MISS will break it.\nBAD and MISS will result in losing LIFE.\n\nThere the primary types of Notes.\n\n▼Blue Regular Notes\nTap in time with the moment they go over the line.\n\n▼Pink Flick Notes\nFlick in time.\nIf multiple Flick notes come at the same time, you can continue flicking without lifting your finger.\n\n▼Green Long Notes\nKeep holding from start to finish and trace the direction.\n*There is no penalty even if you don’t release at the exact timing at the end of a Long note.\n*During long notes, you can briefly lift your finger without breaking the hold, allowing you to switch to another finger for slide patterns and similar notes.\n\n▼Yellow Accent Notes\nNotes with different tap sounds. More likely to achieve PERFECTs.\n\n▼Gray Notes\nIf you select the Rhythm Support option in Live Options, Regular Notes will turn gray during upbeats and similar sections, making timing mismatches easier to understand."
+            "text": "Notes are the icons that travel down the lanes during a Live.\nThe Notes travel down the lane and you are judged on your timing and action when they overlap at the hit lane.\n\nThere are different types of Judgment; PERFECT, GREAT, GOOD, BAD, and MISS, which affect your score and combo.\n\nAlso, if you go to [Live Config] → [Advanced] → [PERFECT+ Display Settings] and turn on \"Display PERFECT+\", the PERFECT+ rating will be displayed during Lives and in the Results.\nAdditionally, even if you do not turn on the above settings, you can check the PERFECT+ count in the Detailed Results Menu that appears when you tap the magnifying glass icon on the Results Menu.\n\nJudgment of GREAT or better keeps your combo going, whereas GOOD, BAD, and MISS will break it.\nBAD and MISS will result in losing LIFE.\n\nThere are the following types of Notes.\n\n▼Blue Notes (Normal)\nTap in time with the moment they go over the line.\n\n▼Pink Notes (Flick)\nFlick in time.\n* If Flick Notes arrive in succession, you can flick repeatedly without lifting your finger from the screen.\n\n▼Green Notes (Long)\nContinue pressing while tracing the Note.\n* There is no penalty even if you don’t release at the exact timing at the end of a Long note.\n* During long notes, you can briefly lift your finger without breaking the hold, allowing you to switch to another finger for slide patterns and similar notes.\n\n▼Yellow Notes (Accent)\nNotes with different tap sounds. More likely to achieve PERFECTs.\n\n▼Gray Notes\nIf you select the Rhythm Support option in Live Options, Regular Notes will turn gray during upbeats and similar sections, making timing mismatches easier to understand."
         }
     },
     {
@@ -1753,28 +1837,28 @@
         "id": "la-help_category-help-rhythm-8-text",
         "data": {
             "id": "la-help_category-help-rhythm-8-text",
-            "text": "Completion Rewards are available for each song, based on Score Ranking, Max Combo, Full Combo Difficulty, and number of times completed."
+            "text": "Technical Success Rate and Technical Score are metrics that indicate a player's skill in the rhythm game.\n\nThe Technical Score is a score calculated solely based on performance in the rhythm game, regardless of the unit's setup or other conditions.\nThe Technical Success Rate is calculated as a percentage of the maximum Technical Score (up to 100.000%).\n\nGo to [Live Config] → [Advanced] → [PERFECT+ Display Settings], and turn on the \"Display Technical Success Rate\" setting to display the Technical Success Rate during a Live.\nAdditionally, even if you do not turn on the above settings, you can check the Technical Success Rate and Technical Score in the Detailed Results Menu that appears when you tap the magnifying glass icon on the Results Menu."
         }
     },
     {
         "id": "la-help_category-help-rhythm-8-title",
         "data": {
             "id": "la-help_category-help-rhythm-8-title",
-            "text": "Completion Rewards"
+            "text": "Technical Success Rate & Technical Score"
         }
     },
     {
         "id": "la-help_category-help-rhythm-9-text",
         "data": {
             "id": "la-help_category-help-rhythm-9-text",
-            "text": "In the Song Shop, you exchange Music Discs for songs!\nSongs you exchange can then be played in Live!\n\nMusic Discs can be obtained in places like Main Quests."
+            "text": "Completion Rewards are available for each song, based on Score Ranking, Max Combo, Full Combo Difficulty, and number of times completed."
         }
     },
     {
         "id": "la-help_category-help-rhythm-9-title",
         "data": {
             "id": "la-help_category-help-rhythm-9-title",
-            "text": "Song Shop"
+            "text": "Completion Rewards"
         }
     },
     {

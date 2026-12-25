@@ -527,6 +527,185 @@
         }
     },
     {
+        "id": "tips-hint-live-option-detail-connection-status-color",
+        "data": {
+            "id": "tips-hint-live-option-detail-connection-status-color",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live-option-detail-connection-status-color-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_CONNECTION_STATUS_COLOR",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live-option-detail-connection-status-display",
+        "data": {
+            "id": "tips-hint-live-option-detail-connection-status-display",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live-option-detail-connection-status-display-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_CONNECTION_STATUS_DISPLAY",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live-option-detail-connection-status-position",
+        "data": {
+            "id": "tips-hint-live-option-detail-connection-status-position",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live-option-detail-connection-status-position-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_CONNECTION_STATUS_POSITION",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_option_auto_retry",
+        "data": {
+            "id": "tips-hint-live_option_auto_retry",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_option_auto_retry-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_AUTO_RETRY",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_option_detail_pause_button",
+        "data": {
+            "id": "tips-hint-live_option_detail_pause_button",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_option_detail_pause_button-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_PAUSE_BUTTON",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_option_detail_perfect_plus_display",
+        "data": {
+            "id": "tips-hint-live_option_detail_perfect_plus_display",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_option_detail_perfect_plus_display-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_PERFECT_PLUS_DISPLAY",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_option_detail_skip_retry_performance",
+        "data": {
+            "id": "tips-hint-live_option_detail_skip_retry_performance",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_option_detail_skip_retry_performance-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_SKIP_RETRY_PERFORMANCE",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_option_detail_technical_achievement_rate_display",
+        "data": {
+            "id": "tips-hint-live_option_detail_technical_achievement_rate_display",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_option_detail_technical_achievement_rate_display-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_TECHNICAL_ACHIEVEMENT_RATE_DISPLAY",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_option_detail_timing_judgement_live_option_auto_retry",
+        "data": {
+            "id": "tips-hint-live_option_detail_timing_judgement_live_option_auto_retry",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_OPTION_DETAIL_TIMING_JUDGEMENT_DETAIL_DISPLAY",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_mode_select",
+        "data": {
+            "id": "tips-hint-live_versus_mode_select",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_mode_select-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_MODE_SELECT",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_option_player_list",
+        "data": {
+            "id": "tips-hint-live_versus_option_player_list",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_option_player_list-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_OPTION_PLAYER_LIST",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_option_ranking_header",
+        "data": {
+            "id": "tips-hint-live_versus_option_ranking_header",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_option_ranking_header-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_OPTION_RANKING_HEADER",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_option_ranking_lane",
+        "data": {
+            "id": "tips-hint-live_versus_option_ranking_lane",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_option_ranking_lane-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_OPTION_RANKING_LANE",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_option_score_difference",
+        "data": {
+            "id": "tips-hint-live_versus_option_score_difference",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_option_score_difference-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_OPTION_SCORE_DIFFERENCE",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_option_score_lane",
+        "data": {
+            "id": "tips-hint-live_versus_option_score_lane",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_option_score_lane-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_OPTION_SCORE_LANE",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_room_setting",
+        "data": {
+            "id": "tips-hint-live_versus_room_setting",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_room_setting-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_ROOM_SETTING",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-hint-live_versus_user_setting",
+        "data": {
+            "id": "tips-hint-live_versus_user_setting",
+            "type": "TipsType_TIPS_TYPE_HINT",
+            "titleLangId": "la-tips-hint-live_versus_user_setting-title",
+            "hintType": "TipsHintType_TIPS_HINT_TYPE_LIVE_VERSUS_USER_SETTING",
+            "order": 1
+        }
+    },
+    {
+        "id": "tips-live_practice",
+        "data": {
+            "id": "tips-live_practice",
+            "type": "TipsType_TIPS_TYPE_TUTORIAL",
+            "titleLangId": "la-tips-live_practice-title",
+            "order": 1
+        }
+    },
+    {
         "id": "tips-achievement",
         "data": {
             "id": "tips-achievement",

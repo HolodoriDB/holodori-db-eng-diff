@@ -21415,6 +21415,2424 @@
         }
     },
     {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+        "threshold": 100,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+            "threshold": "100",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_card-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+        "threshold": 125,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+            "threshold": "125",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_card-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+        "threshold": 150,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+            "threshold": "150",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_card-2",
+                    "quantity": "5"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+        "threshold": 50,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+            "threshold": "50",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_card-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+        "threshold": 75,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+            "threshold": "75",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_card-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+        "threshold": 100,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+            "threshold": "100",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_allmember-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+        "threshold": 200,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+            "threshold": "200",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_allmember-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+        "threshold": 300,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+            "threshold": "300",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_allmember-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+        "threshold": 400,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+            "threshold": "400",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_allmember-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+        "threshold": 500,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+            "threshold": "500",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_allmember-2",
+                    "quantity": "5"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_2-10",
+                    "quantity": "2"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+        "threshold": 20,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+            "threshold": "20",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_2-10",
+                    "quantity": "2"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+        "threshold": 40,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+            "threshold": "40",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_2-10",
+                    "quantity": "3"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+        "threshold": 70,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+            "threshold": "70",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_2-10",
+                    "quantity": "3"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "1",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 2,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "2",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 3,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "3",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 4,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "4",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 5,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "5",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 6,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "6",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 7,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "7",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 8,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "8",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "threshold": 9,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "threshold": "9",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 100,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "100",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 150,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "150",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 200,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "200",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 250,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "250",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 300,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "300",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 350,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "350",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 400,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "400",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 450,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "450",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 50,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "50",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "threshold": 500,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "threshold": "500",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-exchange-anniv_half_comingup",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_mission_clear_count",
+        "threshold": 50,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_mission_clear_count",
+            "threshold": "50",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_limit_break-cmn-sr",
+                    "quantity": "1"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "20000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "20000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+            "threshold": "1",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_1-100",
+                    "quantity": "1"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_1-100",
+                    "quantity": "1"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+        "threshold": 15,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+            "threshold": "15",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_1-100",
+                    "quantity": "1"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+        "threshold": 20,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+            "threshold": "20",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_1-100",
+                    "quantity": "1"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+        "threshold": 3,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+            "threshold": "3",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_1-100",
+                    "quantity": "1"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+        "threshold": 5,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+            "threshold": "5",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-selectable_reward_box-item-card_limit_break-attribute_1-100",
+                    "quantity": "1"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+            "threshold": "1",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_leader-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_leader-2",
+                    "quantity": "5"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+        "threshold": 3,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+            "threshold": "3",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_leader-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+        "threshold": 5,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+            "threshold": "5",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_leader-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+        "threshold": 7,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+            "threshold": "7",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_leader-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+        "threshold": 10000,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+            "threshold": "10000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "100"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+        "threshold": 100000,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+            "threshold": "100000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "100"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+        "threshold": 150000,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+            "threshold": "150000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "100"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+        "threshold": 200000,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+            "threshold": "200000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "100"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+        "threshold": 50000,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+            "threshold": "50000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "100"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_content-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+        "threshold": 20,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+            "threshold": "20",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_content-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+        "threshold": 30,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+            "threshold": "30",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_content-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+        "threshold": 35,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+            "threshold": "35",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_content-2",
+                    "quantity": "5"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+        "threshold": 5,
+        "data": {
+            "missionId": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+            "threshold": "5",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-skill_tree_content-1",
+                    "quantity": "15"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_level_up",
+                    "quantity": "10000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "10000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1000000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1000000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "30"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-card_limit_break-cmn-sr",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1100000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1100000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1200000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1200000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1250000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1250000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1300000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1300000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1000"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1350000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1350000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1400000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1400000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1450000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1450000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 150000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "150000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 1500000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "1500000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1500"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 300000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "300000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 450000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "450000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 600000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "600000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 700000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "700000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "30"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 800000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "800000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "30"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+        "threshold": 900000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+            "threshold": "900000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "30"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-daily-live_play_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-daily-live_play_count",
+            "threshold": "1",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "300"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-daily-live_stamina_consumption",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-daily-live_stamina_consumption",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "300"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 1000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "1000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 10000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "10000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 100000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "100000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 110000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "110000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 120000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "120000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 130000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "130000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 140000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "140000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 150000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "150000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 160000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "160000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 170000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "170000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 180000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "180000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 190000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "190000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 2000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "2000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 20000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "20000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 200000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "200000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 3000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "3000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 30000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "30000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 4000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "4000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 40000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "40000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 5000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "5000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 50000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "50000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 6000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "6000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 60000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "60000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 7000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "7000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 70000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "70000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 8000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "8000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "10"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 80000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "80000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 9000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "9000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-live_reward_up_stamina_recover",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+        "threshold": 90000,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+            "threshold": "90000",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-live_clear_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-live_clear_count",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "750"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-live_clear_count",
+        "threshold": 5,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-live_clear_count",
+            "threshold": "5",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+            "threshold": "10",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "700"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+        "threshold": 25,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+            "threshold": "25",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "700"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+        "threshold": 5,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+            "threshold": "5",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "500"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+        "threshold": 50,
+        "data": {
+            "missionId": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+            "threshold": "50",
+            "rewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-event_badge-marathon_event-normal-012-chapter-01",
+                    "quantity": "1000"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_STONE_TOTAL",
+                    "quantity": "20"
+                },
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-music_release",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_card_level_up_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_card_level_up_count",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "20"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_drop_item_get_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_drop_item_get_count",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "20"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_live_play_count",
+        "threshold": 3,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_live_play_count",
+            "threshold": "3",
+            "rewardMissionPassPointQuantity": "50"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_mini_game_play_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_mini_game_play_count",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "30"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_multi_live_play_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_multi_live_play_count",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "20"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_park_present_receive_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_park_present_receive_count",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "20"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_park_quest_clear_count-daily",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_park_quest_clear_count-daily",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "40"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-daily-increment_work_start_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-daily-increment_work_start_count",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "20"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-absolute_character_get_count",
+        "threshold": 15,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-absolute_character_get_count",
+            "threshold": "15",
+            "rewardMissionPassPointQuantity": "100"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-absolute_character_get_count",
+        "threshold": 30,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-absolute_character_get_count",
+            "threshold": "30",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-absolute_live_deck_evaluation_value",
+        "threshold": 1000000,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-absolute_live_deck_evaluation_value",
+            "threshold": "1000000",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-absolute_live_deck_evaluation_value",
+        "threshold": 800000,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-absolute_live_deck_evaluation_value",
+            "threshold": "800000",
+            "rewardMissionPassPointQuantity": "100"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-absolute_player_level",
+        "threshold": 30,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-absolute_player_level",
+            "threshold": "30",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-absolute_skill_tree_release_count",
+        "threshold": 100,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-absolute_skill_tree_release_count",
+            "threshold": "100",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-absolute_skill_tree_release_count",
+        "threshold": 150,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-absolute_skill_tree_release_count",
+            "threshold": "150",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-increment_live_play_count",
+        "threshold": 50,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-increment_live_play_count",
+            "threshold": "50",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-season-increment_mini_game_play_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-missionpass-270101-season-increment_mini_game_play_count",
+            "threshold": "10",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_card_level_limit_break_count",
+        "threshold": 1,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_card_level_limit_break_count",
+            "threshold": "1",
+            "rewardMissionPassPointQuantity": "100"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_drop_item_get_count",
+        "threshold": 3,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_drop_item_get_count",
+            "threshold": "3",
+            "rewardMissionPassPointQuantity": "50"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth",
+        "threshold": 3,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth",
+            "threshold": "3",
+            "rewardMissionPassPointQuantity": "50"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_live_play_count",
+        "threshold": 30,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_live_play_count",
+            "threshold": "30",
+            "rewardMissionPassPointQuantity": "100"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_live_stamina_consumption",
+        "threshold": 50,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_live_stamina_consumption",
+            "threshold": "50",
+            "rewardMissionPassPointQuantity": "200"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_mini_game_play_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_mini_game_play_count",
+            "threshold": "10",
+            "rewardMissionPassPointQuantity": "100"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_mini_game_stamina_consumption",
+        "threshold": 50,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_mini_game_stamina_consumption",
+            "threshold": "50",
+            "rewardMissionPassPointQuantity": "50"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_multi_live_play_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_multi_live_play_count",
+            "threshold": "10",
+            "rewardMissionPassPointQuantity": "50"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_music_creative_chart_live_clear_count",
+        "threshold": 3,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_music_creative_chart_live_clear_count",
+            "threshold": "3",
+            "rewardMissionPassPointQuantity": "50"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_skill_tree_release_count",
+        "threshold": 5,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_skill_tree_release_count",
+            "threshold": "5",
+            "rewardMissionPassPointQuantity": "100"
+        }
+    },
+    {
+        "mission_id": "mission-missionpass-270101-weekly-increment_work_start_count",
+        "threshold": 10,
+        "data": {
+            "missionId": "mission-missionpass-270101-weekly-increment_work_start_count",
+            "threshold": "10",
+            "rewardMissionPassPointQuantity": "50"
+        }
+    },
+    {
         "mission_id": "mission-achievement-common-absolute_skill_tree_release_count",
         "threshold": 1900,
         "data": {

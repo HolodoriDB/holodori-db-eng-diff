@@ -1689,6 +1689,83 @@
         }
     },
     {
+        "id": "item-event_badge-marathon_event-normal-012-chapter-01",
+        "data": {
+            "id": "item-event_badge-marathon_event-normal-012-chapter-01",
+            "nameLangId": "la-item-event_badge-marathon_event-normal-012-chapter-01-name",
+            "descriptionLangId": "la-item-event_badge-marathon_event-normal-012-chapter-01-description",
+            "type": "ItemType_ITEM_TYPE_MARATHON_EVENT_BADGE",
+            "commonLimitTime": "1799665199000",
+            "assetId": "event-badge-03",
+            "resourceObtainmentRouteGroupId": "resource_obtainment_route-item-event_badge-marathon_event-normal-012-chapter-01",
+            "order": 9002,
+            "expirationRewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "id": "item-exchange-anniv_half_comingup",
+        "data": {
+            "id": "item-exchange-anniv_half_comingup",
+            "nameLangId": "la-item-exchange-anniv_half_comingup-name",
+            "descriptionLangId": "la-item-exchange-anniv_half_comingup-description",
+            "type": "ItemType_ITEM_TYPE_OTHER",
+            "commonLimitTime": "1801425599000",
+            "assetId": "exchange-anniv-half-comingup",
+            "resourceObtainmentRouteGroupId": "resource_obtainment_route-item-anniv_half_comingup",
+            "inventoryItemCategoryType": "InventoryItemCategoryType_INVENTORY_ITEM_CATEGORY_TYPE_OTHER",
+            "order": 11,
+            "expirationRewards": [
+                {
+                    "resourceType": "ResourceType_RESOURCE_TYPE_ITEM",
+                    "resourceId": "item-gold",
+                    "quantity": "1"
+                }
+            ]
+        }
+    },
+    {
+        "id": "item-selectable_reward_box-membership_medal-anniv_half_some_a",
+        "data": {
+            "id": "item-selectable_reward_box-membership_medal-anniv_half_some_a",
+            "nameLangId": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name",
+            "descriptionLangId": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description",
+            "type": "ItemType_ITEM_TYPE_SELECTABLE_REWARD_BOX",
+            "assetId": "selectable-reward-box-blue",
+            "inventoryItemCategoryType": "InventoryItemCategoryType_INVENTORY_ITEM_CATEGORY_TYPE_OTHER",
+            "order": 2
+        }
+    },
+    {
+        "id": "item-selectable_reward_box-membership_medal-anniv_half_some_b",
+        "data": {
+            "id": "item-selectable_reward_box-membership_medal-anniv_half_some_b",
+            "nameLangId": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name",
+            "descriptionLangId": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description",
+            "type": "ItemType_ITEM_TYPE_SELECTABLE_REWARD_BOX",
+            "assetId": "selectable-reward-box-pink",
+            "inventoryItemCategoryType": "InventoryItemCategoryType_INVENTORY_ITEM_CATEGORY_TYPE_OTHER",
+            "order": 3
+        }
+    },
+    {
+        "id": "item-selectable_reward_box-membership_medal-anniv_half_some_c",
+        "data": {
+            "id": "item-selectable_reward_box-membership_medal-anniv_half_some_c",
+            "nameLangId": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name",
+            "descriptionLangId": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description",
+            "type": "ItemType_ITEM_TYPE_SELECTABLE_REWARD_BOX",
+            "assetId": "selectable-reward-box-green",
+            "inventoryItemCategoryType": "InventoryItemCategoryType_INVENTORY_ITEM_CATEGORY_TYPE_OTHER",
+            "order": 4
+        }
+    },
+    {
         "id": "item-card_limit_break-attribute_1-1",
         "data": {
             "id": "item-card_limit_break-attribute_1-1",

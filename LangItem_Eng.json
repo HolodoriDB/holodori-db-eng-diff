@@ -1022,6 +1022,20 @@
         }
     },
     {
+        "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-description",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-description",
+            "text": "A Badge used to exchange for items in the Event Exchange.\nAfter the deadline, they are converted into Hologold."
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-name",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-name",
+            "text": "Event Badge"
+        }
+    },
+    {
         "id": "la-item-event_badge-marathon_event-relay-001-all-description",
         "data": {
             "id": "la-item-event_badge-marathon_event-relay-001-all-description",
@@ -1397,6 +1411,20 @@
         "data": {
             "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name",
             "text": "Event Badge (Ririka)"
+        }
+    },
+    {
+        "id": "la-item-exchange-anniv_half_comingup-description",
+        "data": {
+            "id": "la-item-exchange-anniv_half_comingup-description",
+            "text": "An item used to exchange for Half Anniversary Soon! tab items.\nAfter the deadline, they are converted into Hologold."
+        }
+    },
+    {
+        "id": "la-item-exchange-anniv_half_comingup-name",
+        "data": {
+            "id": "la-item-exchange-anniv_half_comingup-name",
+            "text": "Half-Anniversary Soon! Cake"
         }
     },
     {
@@ -2041,6 +2069,48 @@
         "data": {
             "id": "la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name",
             "text": "A Jar of Crystals L"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description",
+            "text": "Half-Anniversary Soon!\nA box that gives players Membership Medals of their choice"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name",
+            "text": "Membership Medal Box A"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description",
+            "text": "Half-Anniversary Soon!\nA box that gives players Membership Medals of their choice"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name",
+            "text": "Membership Medal Box B"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description",
+            "text": "Half-Anniversary Soon!\nA box that gives players Membership Medals of their choice"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name",
+            "text": "Membership Medal Box C"
         }
     },
     {

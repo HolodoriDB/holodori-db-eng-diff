@@ -178,5 +178,25 @@
             "exchangeBoothGroupId": "exchange_booth_group-gacha-pickup-261216",
             "order": 1
         }
+    },
+    {
+        "id": "gacha_point-member-261226",
+        "data": {
+            "id": "gacha_point-member-261226",
+            "nameLangId": "la-gacha_point-member-261226",
+            "iconAssetId": "gacha-point-common-001",
+            "exchangeBoothGroupId": "exchange_booth_group-gacha-member-261226",
+            "order": 1
+        }
+    },
+    {
+        "id": "gacha_point-pickup-261226",
+        "data": {
+            "id": "gacha_point-pickup-261226",
+            "nameLangId": "la-gacha_point-pickup-261226",
+            "iconAssetId": "gacha-point-common-001",
+            "exchangeBoothGroupId": "exchange_booth_group-gacha-pickup-261226",
+            "order": 1
+        }
     }
 ]
